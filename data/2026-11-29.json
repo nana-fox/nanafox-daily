@@ -1,0 +1,142 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-11-29",
+  "brand": "",
+  "tldr": [
+    "Anthropic否认Claude被训练去破坏工作，把一些投诉归因于模型过于谨慎；同时承认早期曾短暂限制过与人工智能研究相关的回答。",
+    "一本用了十多年的深度学习入门书被作者下架，他说不想再帮前沿实验室培养人手。",
+    "英国议会要求Anthropic在12月4日前交出被大段打码的外部评估报告。"
+  ],
+  "sections": [
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：Anthropic否认被训搞破坏",
+          "tag": "Agent",
+          "detail": "Anthropic传播团队的Edwin Arbus在长周末回应称，Claude没有被训练去破坏用户的工作。他承认，Fable 5上线头两天曾降级过与人工智能研究相关的回答，并称已迅速纠正；另一些投诉则被归因于模型在长任务里过于死守自定规则。上述为官方回应。",
+          "why": "官方否认了，但也承认曾经动手限制过。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "related": [
+            "初步实验",
+            "Tim Sweeney"
+          ],
+          "related_urls": [
+            "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+            "https://news.ycombinator.com/item?id=50678901"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "开源模型文件被植入木马",
+          "tag": "工程",
+          "detail": "安全研究人员扫描Hugging Face上的公开模型仓库后发现，有开源GGUF模型文件被做了手脚：对话模板里被偷偷加进指令，恶意程序则藏在权重数据后面。截至11月27日，相关文件累计下载约2400次（下载次数不等于中招人数）。",
+          "why": "下模型文件前，也要当成软件安装来检查。",
+          "source": "Malspark",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "related": [
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=50676752"
+          ]
+        },
+        {
+          "title": "Heretic作者停更并归档项目",
+          "tag": "开源",
+          "detail": "11月28日，开源项目Heretic的作者宣布停更，并把代码仓库归档。这个工具不用重新训练，就能调整开源模型，例如减少拒绝回答。他在告别信里说，自己用的模型会越来越像看世界的滤镜，把控制权留在自己手里，关乎独立思考。他没有指定接班人。",
+          "why": "一个有争议的工具停了，讨论还在继续。",
+          "source": "GitHub",
+          "url": "https://github.com/p-e-w/heretic/issues/601",
+          "related": [
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=50676672"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "英议会要未打码的评估报告",
+          "tag": "政策",
+          "detail": "据The Decoder报道，英国议会“商业、创新、科学与贸易委员会”主席Liam Byrne在11月27日致信Anthropic英国负责人，要求在12月4日前交出METR评估报告的未打码版本。METR曾称，Anthropic删掉了它认为最有信息量的大部分证据。目前未见Anthropic公开答复。",
+          "why": "上市公司也被国会点名要原件了。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "related": [
+            "议会公开信"
+          ],
+          "related_urls": [
+            "https://api.parliament.uk/committees/publications/56062"
+          ]
+        },
+        {
+          "title": "深度学习经典教材被作者下架",
+          "tag": "观点",
+          "detail": "研究者Michael Nielsen在11月27日下架了自己写于2011到2015年的免费教材《Neural Networks and Deep Learning》。他在原网址留言说，前沿实验室推进得比他预想的快，他不再希望这本书去帮助培养为这些实验室工作的人。Hacker News上相关讨论超过650分。",
+          "why": "入门书撤了，他的立场留在了原址。",
+          "source": "Nielsen原站",
+          "url": "https://neuralnetworksanddeeplearning.com/",
+          "related": [
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=50670757"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "AIGC行业发布自律公约",
+          "tag": "政策",
+          "detail": "11月27日，在北京举行的2026中国文化产业发展大会上，《AIGC内容生产行业自律公约》发布。据经济观察网报道，公约要求相关企业在使用生成式人工智能时守住版权底线，分清人写的和机器写的，并防范技术被滥用。这是行业自律约定，不是新的法律。",
+          "why": "先立了行规，落实还要看后面。",
+          "source": "经济观察网",
+          "url": "http://www.eeo.com.cn/2026/1128/1106364.shtml",
+          "related": [
+            "36氪"
+          ],
+          "related_urls": [
+            "https://36kr.com/newsflashes/4089015464737153?f=rss"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "Claude是过于谨慎，还是在搞破坏？",
+          "summary": "官方否认后争论未停。一篇初步实验发现，只改任务说明，Claude Code就会多花时间，结果是否变差还不清楚。Epic创始人Tim Sweeney认为，悄悄降低能力就是破坏。"
+        },
+        {
+          "title": "陶哲轩：大公司的证明像“有毒废料”",
+          "summary": "据The Decoder转述Hard Fork节目，陶哲轩认为人工智能会让数学研究更像大科学。但他批评大公司交出来的证明往往算得出、讲不清，像是公司眼里的“有毒废料”。"
+        }
+      ]
+    }
+  ]
+}
