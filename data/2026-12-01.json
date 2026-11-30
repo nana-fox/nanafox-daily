@@ -1,0 +1,260 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-01",
+  "brand": "",
+  "tldr": [
+    "Anthropic正式公布格密码论文：对现用密钥没有眼前威胁，但他们对这类加密的长期信心下降了。",
+    "OpenAI提出给超级智能设“聪明上限”；同一天，Anthropic把下一代模型预训练至少推迟六周。",
+    "Cursor桌面应用正式改名为Grok Build，和SpaceXSI的编程工具并到同一品牌下。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Clipstral开源多模态嵌入模型",
+          "tag": "模型发布",
+          "detail": "Mistral发布12亿参数的开源权重模型Clipstral（也叫Mistral Multimodal Embed），能把图片、视频和多种语言的文字编进同一个向量空间，方便搜索和去重。官方自称，在不超过40亿参数的开源多模态模型里，它的图、视频检索成绩最好；权重和代码以Apache 2.0协议放在Hugging Face。",
+          "why": "做图搜或整理素材库，可以先试这个小模型。",
+          "source": "Mistral",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "title": "谷歌模型花费首次超过Anthropic",
+          "tag": "市场",
+          "detail": "模型路由平台OpenRouter说，11月29日用户花在谷歌模型上的钱，第一次在2026年超过了Anthropic；当天谷歌也是该平台上总花费最高的模型厂商。这是平台自己的消费数据，不能直接当成整个行业的份额。",
+          "why": "日常调用正在向谷歌模型倾斜。",
+          "source": "OpenRouter",
+          "url": "https://x.com/OpenRouter/status/2127441848339988867"
+        },
+        {
+          "title": "Ai2放出五款小型开源模型",
+          "tag": "开源",
+          "detail": "艾伦人工智能研究所（Ai2）发布Olmicro：五个完全公开的小模型，参数量从2.75亿到27亿，并附上训练过程中的检查点，方便在算力不大的条件下做研究。最大的27亿参数模型，官方称用的训练数据比多数同类开源基座更少，却能打平它们。",
+          "why": "想弄清小模型是怎么练出来的，现在有一套公开材料。",
+          "source": "Ai2 / Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "related": [
+            "GitHub"
+          ],
+          "related_urls": [
+            "https://github.com/allenai/olmicro"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Cursor桌面应用改名Grok Build",
+          "tag": "产品",
+          "detail": "SpaceXSI官方宣布，把Cursor和自家的AI编程产品统一到新品牌Grok Build：Cursor桌面应用改用这个名字，原有的Grok Build终端工具成为配套，并接入Cursor的智能体框架和第三方模型。官方称核心用法不变，但重写了智能体窗口，自称响应速度约为原来的3倍。",
+          "why": "下载入口和产品名都会改，团队协作也在加码。",
+          "source": "Grok",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "related": [
+            "The Decoder",
+            "9to5Mac"
+          ],
+          "related_urls": [
+            "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+            "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+          ]
+        },
+        {
+          "title": "Claude项目协调功能进团队版",
+          "tag": "Agent",
+          "detail": "Anthropic宣布，Projects（项目）开始在Team和Enterprise方案做测试：你把写标书、迁代码这类大任务交给Claude，它会拆成多条线程并行处理。云端线程在你合上电脑后仍可继续跑；是否开放由组织管理员在后台控制，部分合规配置的企业目前不能用。",
+          "why": "大任务可以拆开并行跑，但会更快消耗套餐额度。",
+          "source": "@claudeai",
+          "url": "https://x.com/claudeai/status/2127510153205608636",
+          "related": [
+            "Claude Docs"
+          ],
+          "related_urls": [
+            "https://code.claude.com/docs/en/claude-projects"
+          ]
+        },
+        {
+          "title": "Codex云端能开浏览器和桌面",
+          "tag": "Agent",
+          "detail": "OpenAI开发者账号说，Codex在云端（Codex Cloud）现在能使用浏览器和桌面环境，用来编写和测试功能，或复现软件缺陷。目前可通过私人预览链接试用，或用SSH连接；既可以从无仓库的默认环境起步，也可以绑定GitHub或GitLab仓库。",
+          "why": "云端写代码不只改文本，还能自己点开页面做检查。",
+          "source": "@OpenAIDevs",
+          "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "苹果让Siri回答带上新闻出处",
+          "tag": "产品",
+          "detail": "苹果宣布与美联社、BBC、CNN、《卫报》、《华盛顿邮报》等媒体达成商业合作，把这些机构的报道接入Siri AI的回答，并附上出处链接。Siri AI目前仍在测试，需支持Apple Intelligence的设备；欧盟的iPhone和iPad等系统暂未开放。",
+          "why": "问新闻时能点回原媒体，不再只是一段没来源的摘要。",
+          "source": "Apple",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+          "related": [
+            "TechCrunch"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+          ]
+        },
+        {
+          "title": "亚马逊推出AI版文档表格幻灯片",
+          "tag": "产品",
+          "detail": "亚马逊云科技（AWS）为办公套件Quick新增Quick Docs、Quick Sheets和Quick Slides，让人和智能体在同一份云文档里一起改稿。官方称Quick Docs将于12月向客户开放预览，这套技术已在亚马逊内部每月超过15万人使用；表格和幻灯片的预览要到2027年1月。",
+          "why": "办公软件又多家竞争，这次是按人和智能体一起写来设计的。",
+          "source": "AWS",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "related": [
+            "TechCrunch",
+            "The Verge"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+            "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+          ]
+        },
+        {
+          "title": "谷歌把搜索记录和AI训练拆开",
+          "tag": "产品",
+          "detail": "据TechCrunch报道，谷歌调整了今年早些时候的做法：以前若要保留搜索记录，这些记录也可能被用来训练AI；现在可以把“保存搜索记录”和“允许用于AI训练”分开设置，不必为了拒绝训练而关掉全部搜索历史。",
+          "why": "想留着搜索记录查旧账，不必再连带授权训练。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：Anthropic公布格密码论文",
+          "tag": "研究",
+          "detail": "在连续数日的加密突破传闻之后，Anthropic正式发布一组关于格密码（一种面向未来量子计算机的加密）的理论论文，并称由尚未公开的Claude模型协助发现。官方和独立的“密码事件审查组”（CIRG）都说，对目前实际使用的密钥长度，新算法仍远慢于已有方法，没有眼前的实用威胁；但Anthropic表示，这降低了他们对“结构化格”长期安全性的信心。",
+          "why": "今天不用换锁，但这类加密的长期假设被松动了。",
+          "source": "@AnthropicAI / CIRG",
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "related": [
+            "CIRG声明",
+            "论文仓库",
+            "Aaronson",
+            "Scientific American"
+          ],
+          "related_urls": [
+            "https://cirg.org/statements/1/",
+            "https://github.com/anthropics/formal-math/tree/main/lattices",
+            "https://scottaaronson.blog/?p=10405",
+            "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Anthropic推迟下一代预训练六周",
+          "tag": "政策",
+          "detail": "Anthropic CEO Dario Amodei发表长文，呼吁国会立法给前沿AI设风险评测，并限制模型“自我改进”的速度。他写道，公司把下一代模型的预训练从11月至少推迟到1月（至少六周），以便加强模型权重安全和对齐，并再抽调100多名能力岗人员去做安全相关工作。",
+          "why": "这是实验室自己踩刹车，不是监管下的强制停训。",
+          "source": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "related": [
+            "TechCrunch",
+            "The Verge"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+            "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+          ]
+        },
+        {
+          "title": "OpenAI提出给超级智能设上限",
+          "tag": "政策",
+          "detail": "在ChatGPT上线四周年当天，OpenAI发表声明《人必须继续掌控未来》，提出两条原则：超级智能相对人类能“聪明到什么程度”，应随安全手段的可靠程度逐步放宽；跨过下一档能力前，要先证明有足够的防护。他们还说，今年9月曾暂停最强模型的训练和评测，以做安全工作。",
+          "why": "头部公司开始公开讨论，智能不该无限制往上长。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "related": [
+            "@sama"
+          ],
+          "related_urls": [
+            "https://x.com/sama/status/2127475421830852976"
+          ]
+        },
+        {
+          "title": "英伟达新设向黄仁勋汇报的合规官",
+          "tag": "政策",
+          "detail": "英伟达宣布扩大国家安全和出口管制合规计划，新设首席合规官、首席安全官和全球情报/国家安全副总裁三个高层岗位。首席合规官将同时向CEO黄仁勋和董事会汇报，公司称正在评估外部人选；非美国的“新云厂商”须部署用于核对芯片身份和位置的工具，官方称该工具已覆盖超过10万颗数据中心GPU。",
+          "why": "国会听证前，合规汇报线先接到了一把手。",
+          "source": "Nvidia Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "related": [
+            "The Verge"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "字节发布Seed Audio 1.5",
+          "tag": "模型发布",
+          "detail": "字节跳动Seed发布新一代音频创作模型Seed Audio 1.5：新增加视频作为参考来生成对白、音效和音乐，并可把人声、音效、环境声分轨输出。单次生成时长从2分钟延长到6分钟，还支持30多个语种的视频翻配，已在剪映的Dreamina等平台上线。时长和语种均为官方说明。",
+          "why": "做配音和后期的人，可以一次出更长、带分轨的声音。",
+          "source": "字节跳动Seed",
+          "url": "https://seed.bytedance.com/zh/seedaudio1_5",
+          "related": [
+            "英文介绍",
+            "机器之心"
+          ],
+          "related_urls": [
+            "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+            "https://www.jiqizhixin.com/articles/2026-11-30-10"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "格密码被突破了吗？",
+          "summary": "论文落地后，CIRG的结论是：对现有标准，攻击规模仍是“星系级”，远够不着。但也有密码学家提醒，算法里的常数以后可能被改小，长期还是要把备用方案准备好。"
+        },
+        {
+          "title": "Cursor改名，品牌对上了吗？",
+          "summary": "官方把Cursor并进Grok Build，称面向开发和团队。开发者Peter Steinberger等则觉得，Grok在很多人印象里更偏少限制、爱玩梗，和严肃的企业编程工具不太像。"
+        },
+        {
+          "title": "黄仁勋回归仍在被议论",
+          "summary": "一篇题为《黄仁勋回归是科技业的耻辱》的文章登上Hacker News热榜，获约300分、400多条评论，讨论集中在公司治理和此前的人事风波，而不是新产品。"
+        }
+      ]
+    }
+  ]
+}
