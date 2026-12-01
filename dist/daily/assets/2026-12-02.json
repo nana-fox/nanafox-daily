@@ -1,0 +1,234 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-02",
+  "brand": "",
+  "tldr": [
+    "亚马逊放出面向写代码和跑智能体的开放权重模型Ergo，美国这边终于有了能跟中国开源模型正面对标的选择。",
+    "谷歌把预测细胞对药物反应的CellGemma开源了，实验室可以先在电脑上筛一轮，再进湿实验。",
+    "英伟达公布下一代开源模型Nemotron 4，并把为太空设计的AI服务器交给SpaceX，准备明年送上轨道。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "亚马逊发布开放权重模型Ergo",
+          "tag": "模型发布",
+          "detail": "亚马逊推出面向写代码和跑智能体的开放权重模型Ergo，权重可下载，也可在Bedrock按量调用。独立评测平台Artificial Analysis给出综合智能指数38分，称它是目前领先的美国开放权重模型。官方还说，它在美国开放权重模型的7项编程测试中全部第一。",
+          "why": "美国终于有了能跟中国开源模型对打的选择。",
+          "source": "Amazon / Artificial Analysis",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "related": [
+            "TechCrunch",
+            "WIRED",
+            "The Decoder",
+            "Hugging Face"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+            "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+            "https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+          ]
+        },
+        {
+          "title": "英伟达公布Nemotron 4系列",
+          "tag": "模型发布",
+          "detail": "英伟达在华盛顿GTC上公布新一代开放权重模型家族Nemotron 4，面向写代码和企业智能体。官方说最先推出的是Super，预计2027年初上市，随后还有更大的Ultra和更轻的Lightning；同期还宣布了用于给任务分派模型的“决策模型”。目前还不能下载或调用，只是路线图。",
+          "why": "想用它做长期编程智能体，还得再等几个月。",
+          "source": "NVIDIA",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx",
+          "related": [
+            "CNBC",
+            "NVIDIA Blog"
+          ],
+          "related_urls": [
+            "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+            "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "亚马逊推出智能体护栏Greenlight",
+          "tag": "Agent",
+          "detail": "亚马逊云科技发布预览服务Greenlight：你用日常语言写下规则，它再转成形式逻辑（用数学方法检查规则是否总能成立），并在智能体调用工具之前拦截违规动作。规则部署在智能体程序之外，官方称它无法自行绕过；默认是“没有批准就不能用工具”。",
+          "why": "想让智能体自动办事，先得有它改不了的规则。",
+          "source": "AWS",
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "related": [
+            "AWS产品页"
+          ],
+          "related_urls": [
+            "https://aws.amazon.com/greenlight/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Claude能在苹果手表上语音用",
+          "tag": "产品",
+          "detail": "据TechCrunch报道，Anthropic推出Apple Watch专用Claude应用，用说话就能对话、交办任务。官方称所有方案都可用，包括免费档；需要watchOS 26，并配对已安装最新版Claude的iPhone。",
+          "why": "走路开会时，也能口头把任务交给Claude。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        },
+        {
+          "title": "德国托管商推出欧洲推理接口",
+          "tag": "产品",
+          "detail": "德国托管商Hetzner推出推理API，在欧盟境内提供开放权重模型的调用，接口兼容OpenAI格式，并称不会留存数据。这条消息在Hacker News上获得超过500分，讨论集中在把推理留在欧洲、降低对单一厂商的依赖。",
+          "why": "想把调用留在欧洲、又不绑死一家模型，多了选择。",
+          "source": "Hetzner",
+          "url": "https://www.hetzner.com/ai/inference-api/"
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "谷歌开源细胞药物反应模型",
+          "tag": "研究",
+          "detail": "谷歌DeepMind发布开放模型CellGemma，用来预测人体细胞对药物和基因干预的反应，便于先在电脑上筛选方案。它基于Gemma 4，官方称可在一块现代工作站显卡上运行；合作实验室按模型建议预处理肿瘤细胞后，原本无效的CAR-T（一种免疫细胞疗法）清除了癌细胞。权重以Apache 2.0协议开放。",
+          "why": "做药和癌症研究，可以先虚拟筛一轮再进实验室。",
+          "source": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "related": [
+            "@sundarpichai",
+            "@demishassabis"
+          ],
+          "related_urls": [
+            "https://x.com/sundarpichai/status/2127810568619012413",
+            "https://x.com/demishassabis/status/2127850794989109276"
+          ]
+        },
+        {
+          "title": "GPT-6 Astra解开最难网络靶场",
+          "tag": "研究",
+          "detail": "英国AI安全研究所（AISI）说，GPT-6 Astra和更强的GPT-6.2 Astra，在其迄今最难的网络攻防靶场“Zero Energy”上，每一次完整测试都解开了。这个模拟网络没有故意埋下的攻击路径；测试时关闭了模型的网络攻击防护，因此不能代表线上实际产品。6.2最快一次用时5小时18分钟。",
+          "why": "最强模型关了防护，已能自己摸索真实网络漏洞。",
+          "source": "AISI",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：黄仁勋称“犯了严重错误”",
+          "tag": "政策",
+          "detail": "黄仁勋在国会闭门听证前公开了开场陈述，The Verge刊出文本并引用他的话：“我犯了严重错误”。他同时写道，与前Megaspeed高管Alice Huang往来时，并不认为对方是中国间谍，也否认向其提供过英伟达的敏感信息。完整问答尚未公开。",
+          "why": "人事风波进入听证，目前只有他单方面的书面说明。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "related": [
+            "TechCrunch"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+          ]
+        },
+        {
+          "title": "更新：英伟达公布星上AI服务器",
+          "tag": "芯片",
+          "detail": "英伟达与SpaceX联合公布Kyber Galaxy：把一套完整的Vera Rubin NVL72系统改造成适合轨道运行的AI服务器，官方称可连接72颗Rubin GPU和36颗Vera CPU，体积约为地面同类的三分之一，计划2027年随SpaceX发射。此前SpaceX已获准部署算力卫星星座。",
+          "why": "太空数据中心从批文推进到了可发射的硬件规格。",
+          "source": "NVIDIA / The Verge",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "related": [
+            "The Verge",
+            "CNBC"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+            "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+          ]
+        },
+        {
+          "title": "Vera Rubin在AWS上正式开放",
+          "tag": "芯片",
+          "detail": "亚马逊云科技的EC2 P7 UltraServers（搭载英伟达Vera Rubin，含NVL72系统）正式向客户开放。官方称，其GPU算力约为上一代P6e-GB300的2.3倍，适合服务超万亿参数的混合专家模型和长上下文推理。",
+          "why": "云上最新一代训练推理机器，现在可以直接租。",
+          "source": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        },
+        {
+          "title": "更新：Character.AI要卖用户数据",
+          "tag": "市场",
+          "detail": "据TechCrunch报道，已破产的聊天机器人公司Character.AI准备拍卖约2100万个美国账户的数据，包括对话内容、IP和位置等；目前披露的唯一出价方是一家匿名公司，报价1000万美元。此前已有42个州的检察长试图阻止这宗交易，理由是买家未必会遵守原隐私政策。",
+          "why": "对话记录一旦易主，当初的隐私承诺可能失效。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "阶跃发布旗舰模型Step 5",
+          "tag": "模型发布",
+          "detail": "阶跃星辰正式发布旗舰模型Step 5，面向编程和智能体任务，今日起可在官方平台及多家云和编程工具中调用。官方称，它在Artificial Analysis综合智能指数上得到40分，在已知参数低于1万亿的参评模型中排第一；与9月的Preview相比，单任务平均输出token减少约53%。",
+          "why": "国内又多了一个能直接用来写代码的主力模型。",
+          "source": "阶跃星辰 / 量子位",
+          "url": "https://www.stepfun.com/step-5/",
+          "related": [
+            "量子位",
+            "模型文档"
+          ],
+          "related_urls": [
+            "https://www.qbitai.com/2026/12/514193.html",
+            "https://platform.stepfun.com/docs/zh/guides/models/step-5"
+          ]
+        },
+        {
+          "title": "百度模型市场下架美企模型",
+          "tag": "市场",
+          "detail": "据Semafor报道，百度11月上线的“Token Exchange”曾上架OpenAI和谷歌模型，在记者询问来源后这些条目被撤下。OpenAI回应称，这些上架未经授权，公司会处理未经许可的转售。百度称该平台只是把请求转给第三方供应商。",
+          "why": "国内聚合市场想卖美国模型，授权关还是过不去。",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace"
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "Ergo的“开放”有多开放？",
+          "summary": "Ergo被当成美国对标中国开源模型的答卷，也登上Hacker News热榜。但许可证规定：做模型转售、且连续12个月营收超过2000万美元的公司，须另与亚马逊书面约定。"
+        },
+        {
+          "title": "黄仁勋听证，外界只看到开场白",
+          "summary": "开场陈述里的“我犯了严重错误”被广泛引用，同时他否认向涉嫌间谍的对象提供敏感信息。闭门听证的完整问答还没公开，讨论多集中在认错的范围到底有多大。"
+        },
+        {
+          "title": "Anthropic为何在最忙一周封号？",
+          "summary": "一家做电商客服智能体的公司在Hacker News发文（约430分），称Claude突然被停用，对方怀疑流量像在“蒸馏”模型。他们说自己走的是不留存数据的通道，希望停用也能给出理由和申诉途径。"
+        }
+      ]
+    }
+  ]
+}
