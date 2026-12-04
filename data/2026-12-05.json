@@ -1,0 +1,189 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-05",
+  "brand": "",
+  "tldr": [
+    "阿里开源了面向单卡就能跑的Qwen4小模型。",
+    "英伟达因内部调查和内控缺陷，申请延期提交季报。",
+    "台积电再向美国芯片工厂追加1000亿美元投资。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "阿里开源Qwen4小模型",
+          "tag": "模型发布",
+          "detail": "阿里开源Qwen4-35B-A3B：总参数约350亿，每次只用其中约30亿，支持文字、图片和视频输入，上下文可达100万。官方称量化后可在单张GPU上运行，能力接近更大的同门模型。权重为Apache 2.0许可，能力评测为官方自报。",
+          "why": "量化后一张显卡就能跑开源模型。",
+          "source": "@Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+          "related": [
+            "Hugging Face",
+            "HF介绍博文",
+            "阿里云文档",
+            "Sebastian Raschka"
+          ],
+          "related_urls": [
+            "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "https://huggingface.co/blog/qwen4",
+            "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+            "https://x.com/rasbt/status/2128877203689521377"
+          ]
+        },
+        {
+          "title": "更新：独立评测给MiniMax M4打分",
+          "tag": "模型发布",
+          "detail": "独立评测机构Artificial Analysis给刚发布的MiniMax M4打出47分，与Kimi K3.1 Pro持平，但单次评测成本不到其一半。权重仍未开放，官方称需完成内部和第三方安全评估后再放出。",
+          "why": "今天终于有了独立对照。",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m4",
+          "related": [
+            "@ArtificialAnlys"
+          ],
+          "related_urls": [
+            "https://x.com/ArtificialAnlys/status/2128949346867843393"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Copilot Fusion登顶写代码榜",
+          "tag": "Agent",
+          "detail": "微软GitHub Copilot中的Fusion，在独立评测机构Artificial Analysis的编程智能体榜上以60分排第一。它会在Anthropic和OpenAI等多家模型之间自动调度。该机构称，单次任务成本约为Claude Code里Opus 5.5的三分之一。",
+          "why": "写代码的智能体也可以更便宜。",
+          "source": "Artificial Analysis",
+          "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+          "related": [
+            "Satya Nadella"
+          ],
+          "related_urls": [
+            "https://x.com/satyanadella/status/2128913324612219128"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "谷歌Chrome将停用一类旧证书",
+          "tag": "产品",
+          "detail": "谷歌Chrome宣布，自2027年3月15日起，将不再默认信任使用ECDSA P-256（一种目前广泛使用的加密算法）作为密钥的证书颁发机构。相关网站需提前更换证书，否则用户会看到全屏警告。官方同时呼吁尽快改用抗量子加密。",
+          "why": "不换证书，浏览器会直接警告。",
+          "source": "Chrome Security",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        },
+        {
+          "title": "DoorDash称遭自动AI工具入侵",
+          "tag": "产品",
+          "detail": "据The Verge报道，DoorDash披露11月遭遇网络攻击，黑客使用“自动化AI工具”进入系统。公司称，受影响的主要是用户姓名、邮箱、电话和送货地址；完整银行信息和密码未泄露，也未公布涉及人数。",
+          "why": "地址和电话可能已泄露，要小心钓鱼。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Anthropic发文讨论如何给模型限速",
+          "tag": "研究",
+          "detail": "Anthropic首席科学家Jared Kaplan发文，公开该公司预训练损失曲线，呼应OpenAI此前做法，并讨论如何给前沿模型“限速”。他指出，损失几乎看不出强化学习（让模型在试错中变强）带来的能力跃升；只限制预训练，实验室可能转而加大这类训练。他还提到，今年多数Claude模型的训练计算量不到1e26次。",
+          "why": "只限制预训练，风险可能被赶到别处。",
+          "source": "Anthropic / Kaplan",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "related": [
+            "@AnthropicAI",
+            "Mark Chen"
+          ],
+          "related_urls": [
+            "https://x.com/AnthropicAI/status/2128932614069444731",
+            "https://x.com/markchen90/status/2128978744442560614"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：英伟达推迟提交季报",
+          "tag": "政策",
+          "detail": "英伟达向美国证交会提交延期通知，无法按时提交季度报告（10-Q），打算在五个日历日内补交。公司称，董事会对首席执行官黄仁勋等人的调查中，发现财务报告内控存在“重大缺陷”，管理层“未能树立恰当的高层基调”；已公布财报数字并未因此更正，但年报中的内控有效结论不再可依赖。公司还在复查台湾地区受管制产品出货。",
+          "why": "内控结论不再能直接采信。",
+          "source": "SEC 12b-25",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "related": [
+            "CNBC",
+            "StockAnalysis"
+          ],
+          "related_urls": [
+            "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+            "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+          ]
+        },
+        {
+          "title": "台积电向美国工厂再投千亿美元",
+          "tag": "市场",
+          "detail": "台积电宣布，再向美国亚利桑那州芯片园区追加1000亿美元投资。该消息在第五座晶圆厂奠基仪式上公布。苹果、AMD、博通和高通首席执行官到场；据报道，英伟达黄仁勋缺席。",
+          "why": "先进芯片不够用，美国还在加码。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "豆包工作AI同事向飞书企业开放",
+          "tag": "产品",
+          "detail": "据量子位报道，字节跳动的豆包工作在飞书里推出“AI同事”：可以进入企业通讯录、被群里点名接任务，并在授权后读写文档、走审批。该功能已于12月3日向所有飞书企业客户全量开放，开通后提供14天免费试用。",
+          "why": "可在飞书里给AI同事派活和审批。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514978.html"
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "英伟达把问题写进了监管文件",
+          "summary": "听证刚过，公司又向证交会承认内控存在重大缺陷，还要复查出口合规。这不再只是人事风波。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "title": "用什么尺子给前沿模型限速",
+          "summary": "OpenAI先公开损失曲线，Anthropic今天跟进，但提醒：只卡预训练，实验室可能把力气转到更危险的训练上。",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "title": "一张显卡上的开源旗舰",
+          "summary": "Qwen4小模型登上Hacker News热榜，讨论集中在：开源、能看图，还能在本地跑起来。",
+          "url": "https://news.ycombinator.com/item?id=50755448"
+        }
+      ]
+    }
+  ]
+}
