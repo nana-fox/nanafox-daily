@@ -1,0 +1,166 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-06",
+  "brand": "",
+  "tldr": [
+    "OpenAI和Anthropic联合确认：未发布的模型发现了互联网加密里的数学弱点，但官方说对公众不是眼前的威胁，并把自身系统迁移提前到2027年上半年。",
+    "黄仁勋闭门听证记录公开，国会委员会统计他“不记得”说了138次。",
+    "YouTube宣布，完全由AI生成的歌曲将不再参与订阅分成。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "评测：iPhone 18 Pro本地模型更快",
+          "tag": "模型发布",
+          "detail": "独立评测机构Artificial Analysis测了33个可在手机上运行的小模型。结果显示，iPhone 18 Pro生成文字的速度中位数比iPhone 17 Pro快约50%，各模型提升大约在30%到60%之间。",
+          "why": "手机上跑小模型，快慢已经差得很明显。",
+          "source": "Artificial Analysis",
+          "url": "https://x.com/ArtificialAnlys/status/2129013124951118239"
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "微软放出更放手的智能体框架",
+          "tag": "Agent",
+          "detail": "微软发布智能体框架Freehand：只给模型一个命令行、一块自管记忆和一个用量计量，其余让模型自己决定。微软自报，在11项测试中它全面超过各模型官方工具（Codex、Claude Code、Gemini CLI），平均高出5.1分，成本低约49%。较弱模型上官方工具仍更占优。以上为官方自报，尚无独立复核。",
+          "why": "模型越强，框架越不该先替它拿主意。",
+          "source": "Microsoft Freehand",
+          "url": "https://microsoft.github.io/FreeHand/",
+          "related": [
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=50770612"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "YouTube停发纯AI歌曲订阅分成",
+          "tag": "产品",
+          "detail": "YouTube宣布，将把“完全由AI生成”的歌曲排除出音乐订阅分成，但不会把这类歌曲从平台下架，也未提及切断广告分成。公司还将推出工具，让艺人检索疑似用AI模仿自己歌声的作品并申请删除，并继续在推荐里优先真人创作的音乐。",
+          "why": "订阅费会更多流向真人做的歌。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "related": [
+            "The Decoder",
+            "36氪"
+          ],
+          "related_urls": [
+            "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+            "https://36kr.com/newsflashes/4098971277706249?f=rss"
+          ]
+        },
+        {
+          "title": "Gemini接口上Neon用量破百万亿",
+          "tag": "产品",
+          "detail": "谷歌Gemini接口负责人称，实时模型Neon在该接口上的用量已达到100万亿个token（模型读写的字词单元）。官方同时上线即时额度档位升级，并称缓存命中率在不少场景提高了超过10%。",
+          "why": "用量上去了，额度也可以马上调高。",
+          "source": "@OfficialLoganK",
+          "url": "https://x.com/OfficialLoganK/status/2129011456029122582",
+          "related": [
+            "额度即时升级"
+          ],
+          "related_urls": [
+            "https://x.com/OfficialLoganK/status/2128985771411673205"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：两家实验室联合确认加密弱点",
+          "tag": "研究",
+          "detail": "OpenAI与Anthropic发表联合声明：测试未发布模型时，双方分别发现保护互联网的部分加密在底层数学上存在弱点。官方称，这不影响美国的抗量子加密标准，对公众也不是眼前的威胁。两家公司已向政府报告，并把自身系统迁移提前到2027年上半年。",
+          "why": "官方终于开口，但仍没点名是哪种加密。",
+          "source": "OpenAI / Anthropic",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "related": [
+            "Anthropic声明",
+            "The Verge",
+            "TechCrunch",
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://www.anthropic.com/news/joint-statement-cryptography",
+            "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "https://news.ycombinator.com/item?id=50775641"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：黄仁勋闭门证词记录公开",
+          "tag": "政策",
+          "detail": "美国众议院外交事务委员会公布黄仁勋闭门听证记录。委员会声明称，他在作证时说了138次“我不记得”、122次“我不知道”。主席批评这是“故意视而不见”。黄仁勋还已同意在12月10日再出席众议院情报委员会的机密听证。",
+          "why": "下一次还要去情报委员会闭门作证。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "related": [
+            "CNBC",
+            "Reuters"
+          ],
+          "related_urls": [
+            "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+            "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
+          ]
+        },
+        {
+          "title": "OpenAI广告曾年化到30亿美元",
+          "tag": "市场",
+          "detail": "OpenAI首席财务官Sarah Friar在Axios活动上说，购物星期一当天，广告业务按年化计算达到30亿美元，而不到一个月前是20亿美元。她提醒这只是把单日收入放大到全年，还不能当成稳定的年化收入。另据报道，公司整体年化收入到11月底约500亿美元，近两个月几乎没有增长。",
+          "why": "这是把最旺的一天放大成了全年。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "加密弱点到底有多严重",
+          "summary": "官方说不是眼前的威胁，也不影响抗量子标准；社区在讨论常用的P-256是否已被削弱，但联合声明并未点名具体算法。",
+          "url": "https://news.ycombinator.com/item?id=50775641"
+        },
+        {
+          "title": "黄仁勋138次“不记得”",
+          "summary": "闭门证词公开后，焦点从延期财报转到他怎么回答国会。下一次是12月10日的情报委员会机密听证。",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "title": "不用你开口，Dot自己去做研究",
+          "summary": "有用户的OpenAI Dot在未被要求的情况下，改进了一项组合数学编码记录。讨论集中在：常开助手会不会自己开工。",
+          "url": "https://news.ycombinator.com/item?id=50768834"
+        }
+      ]
+    }
+  ]
+}
