@@ -1,0 +1,174 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-07",
+  "brand": "",
+  "tldr": [
+    "据报道，美国国家安全局在考虑给用AI做敏感密码学研究的人上保密许可，谷歌、OpenAI和Anthropic已按要求暂停这类工作。",
+    "英国商务大臣拒绝新立AI法，理由是怕因此拿不到最前沿的模型。",
+    "摩尔线程公告，国产全功能GPU首次在单个集群交付并点亮2万张卡。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "亚马逊发布新一代预报模型",
+          "tag": "模型发布",
+          "detail": "亚马逊科学团队发布时间序列模型Chronos-3，可用自然语言补充预报条件，比如写清“下周一是复活节”。官方称，在自建测试里加上文字说明，平均能把误差降低约30%；共五个尺寸，全部开放权重。",
+          "why": "节假日说明不必再手工做成表格。",
+          "source": "Amazon Science",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "related": [
+            "GitHub发布",
+            "MarkTechPost"
+          ],
+          "related_urls": [
+            "https://github.com/amazon-science/chronos-forecasting/releases/tag/v3.0.0",
+            "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "据报道苹果考虑做智能体商店",
+          "tag": "产品",
+          "detail": "《The Verge》援引彭博报道称，苹果不只是考虑给Siri的第三方扩展单独开一块应用商店，还可能让应用自带智能体（能替你办事的AI助手），再由Siri去调用。古尔曼批评这仍是“过时的软件思路”。",
+          "why": "苹果想赶智能体，又不想丢应用商店。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261206/p7#a261206p7"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "腾讯公开开源模型做数学研究",
+          "tag": "研究",
+          "detail": "腾讯混元公布140道未解数学题的评测，并开源证明工具HyProver。官方称Hy4解出52题，搭配该工具又多解13题，还公开了成功和失败的推理过程。文中所谓闭源模型已攻克千禧年难题，仅为该文声称。",
+          "why": "开源模型做研究，过程终于能被检查。",
+          "source": "腾讯混元",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "related": [
+            "GitHub轨迹",
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/Results%20of%20benchmark%20HYM140/README.md",
+            "https://news.ycombinator.com/item?id=50784883"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "据报道美局拟限制AI密码研究",
+          "tag": "政策",
+          "detail": "路透社援引知情人士称，美国国家安全局正考虑要求从事敏感AI密码学研究的人持有保密许可，并让该局优先看到重大发现。消息人士称谷歌、OpenAI和Anthropic已按要求暂停相关研究；路透社未能确认这会不会成为正式规定。",
+          "why": "加密弱点曝光后，研究或将被管起来。",
+          "source": "路透社（据报道）",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "related": [
+            "Techmeme",
+            "Unite.AI",
+            "Hacker News"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261206/p12#a261206p12",
+            "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/",
+            "https://news.ycombinator.com/item?id=50787397"
+          ]
+        },
+        {
+          "title": "英国商务大臣拒绝新立AI法",
+          "tag": "政策",
+          "detail": "英国商务大臣雷诺兹周日在BBC表示，如果因为新立法而拿不到国外的最前沿模型，将是“适得其反”。他仍要把监管和人的控制放在核心，但不单独新立一部AI法。此前情报高官刚警告过AI风险。",
+          "why": "英国更怕立法后被切断前沿模型供应。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+        },
+        {
+          "title": "司法部长称未见英伟达犯罪证据",
+          "tag": "政策",
+          "detail": "美国司法部长布兰奇周日在电视节目中说，目前没有证据表明英伟达触犯了刑事法律，并将其视为“良好企业公民”。他同时表示，司法部仍在调查这些服务器如何进入中国，并认为中间商“必须对英伟达撒谎”。",
+          "why": "国会在施压，司法部目前并不认罪。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        },
+        {
+          "title": "估值过亿的应用生成公司停运",
+          "tag": "市场",
+          "detail": "TechCrunch报道，旧金山应用生成（用一句话写程序）公司Anything通知用户关停：12月11日关掉编辑器，2027年1月4日停止托管，3月4日前可导出。该公司去年融资后估值达1亿美元，未说明关停原因。",
+          "why": "用一句话做应用的赛道，已有人退场。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "摩尔线程单集群交付2万张GPU",
+          "tag": "芯片",
+          "detail": "摩尔线程公告，全功能GPU产品MTT S5000首次在单个智算集群交付2万张卡，相关订单已全部交付。客户反馈该集群已全部上架并点亮，后续主要用于大模型训练，也可做推理。公司提醒这只是阶段性进展，收入确认仍不确定。",
+          "why": "国产训练卡第一次公开走到2万卡集群。",
+          "source": "摩尔线程公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
+          "related": [
+            "财联社",
+            "第一财经"
+          ],
+          "related_urls": [
+            "https://www.cls.cn/detail/2554086",
+            "https://www.yicai.com/brief/103469736.html"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "开源模型能不能当数学助手",
+          "summary": "腾讯公开了开源模型做未解数学题的成功和失败过程。据HN热点汇总，相关帖725分、278条评论。",
+          "url": "https://news.ycombinator.com/item?id=50784883"
+        },
+        {
+          "title": "本地小模型是不是已经够用",
+          "summary": "有开发者写，现在的开源小模型已经能覆盖自己的日常任务。据HN热点汇总，487分、401条评论。",
+          "url": "https://news.ycombinator.com/item?id=50783316"
+        },
+        {
+          "title": "聊天应用界面的“坏味道”",
+          "summary": "一篇清单在讨论AI聊天界面常见的别扭设计，以及怎样避免。据HN热点汇总，620分、269条评论。",
+          "url": "https://news.ycombinator.com/item?id=50783703"
+        }
+      ]
+    }
+  ]
+}
