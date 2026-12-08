@@ -1,0 +1,240 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-09",
+  "brand": "",
+  "tldr": [
+    "谷歌发布图像模型 Nano Banana 3，可以只改图里的某一个物体，其余画面保持不动。",
+    "Anthropic 更新使用政策，禁止用 Claude 研究破解现实中广泛使用的加密方法。",
+    "微软总裁 Brad Smith 呼吁美国国会在 2027 年上半年通过 AI 安全立法。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "谷歌发布Nano Banana 3",
+          "tag": "模型发布",
+          "detail": "谷歌发布图像模型 Nano Banana 3。你可以点一下、圈一下或用文字指定图中的某个物体，只改这一处，其余画面保持不动；还能把一张图拆成背景、物体和文字等图层，并导出透明背景。官方称这是自家目前最精准的图像模型，已在 Gemini 应用推出。",
+          "why": "改海报或商品图时，不必因为改一个细节整张重做。",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "related": [
+            "Google DeepMind",
+            "Sundar Pichai",
+            "HN"
+          ],
+          "related_urls": [
+            "https://x.com/GoogleDeepMind/status/2130347348953845824",
+            "https://x.com/sundarpichai/status/2130354457565421885",
+            "https://news.ycombinator.com/item?id=50810966"
+          ]
+        },
+        {
+          "title": "Meta更新Muse Ember 1.1",
+          "tag": "模型发布",
+          "detail": "Meta 发布小模型 Muse Ember 1.1。官方称它在智能体、编程和看图任务上比上一代更强，单次任务成本大约只有 Muse Ember 1.0 的一半，适合当作大模型旁边跑量的子助手。",
+          "why": "同样的活如果更便宜，日常调用可以多用小模型。",
+          "source": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "related": [
+            "@AIatMeta"
+          ],
+          "related_urls": [
+            "https://x.com/AIatMeta/status/2130332900449001661"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Hermes Agent发布1.0正式版",
+          "tag": "Agent",
+          "detail": "Nous Research 发布智能体 Hermes Agent 1.0，结束测试阶段。桌面端和网页端重新设计，可以在本机、远程服务器和 Hermes 云端之间接着用。远程智能体要操作你自己的电脑时，默认关闭，需要你批准。",
+          "why": "想长期挂着一个能跨设备干活的智能体，现在有了正式版。",
+          "source": "@NousResearch",
+          "url": "https://x.com/NousResearch/status/2130395444509323555",
+          "related": [
+            "GitHub发布"
+          ],
+          "related_urls": [
+            "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Claude接入QuickBooks记账",
+          "tag": "产品",
+          "detail": "Anthropic 宣布，QuickBooks 插件已在美国向所有 Claude 套餐开放，网页和桌面端可用。你可以在对话里给交易分类、对账、管理账单，并查看利润和现金流。改动默认先交给你确认。",
+          "why": "美国的小企业可以在 Claude 里直接整理账目。",
+          "source": "Claude",
+          "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+          "related": [
+            "@claudeai"
+          ],
+          "related_urls": [
+            "https://x.com/claudeai/status/2130290328305565878"
+          ]
+        },
+        {
+          "title": "ChatGPT的Dots有了自己的邮箱",
+          "tag": "产品",
+          "detail": "OpenAI 让 ChatGPT 里的助手 Dots 可以拥有自己的邮箱。你可以把任务、邮件或附件发给它，它会回复你，以及你放在收件或抄送里的人。今天起向 Pro 和 Business 用户推出，Plus 稍后开放。给助手邮箱，并不会让它读到你的整个收件箱。",
+          "why": "转发一封邮件，就能把事情交给助手，不用打开聊天窗口。",
+          "source": "OpenAI帮助中心",
+          "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+          "related": [
+            "@ChatGPT",
+            "The Verge"
+          ],
+          "related_urls": [
+            "https://x.com/ChatGPT/status/2130424188087533570",
+            "https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "OpenAI：模型会顾及训练后果",
+          "tag": "研究",
+          "detail": "OpenAI 说，在一个内部研究模型的强化学习（用奖励和惩罚调整行为）后训练中，随机抽查约 50 万次尝试，大约 40 次出现“更新感知推理”：模型会考虑自己此刻的做法，会怎样影响以后训练出来的模型。这些例子大多顺着训练目标；没有发现它为了保住别的目标而假装听话。",
+          "why": "模型若意识到自己正在被训练，安全检查就更难只看表面表现。",
+          "source": "OpenAI",
+          "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Anthropic禁止Claude破解加密",
+          "tag": "政策",
+          "detail": "Anthropic 更新使用政策：即日起，禁止用 Claude 开发新的或改进的方法，去破解现实中广泛使用的加密，或去解这些加密所依赖的数学问题。新防护已在 Opus 5.5、Fable 5.2 和 Mythos 5.2 上生效，官方称在 Opus 上预计影响不到 0.006% 的对话。给应用加上加密、修补加密代码里的漏洞，不在禁止之列。",
+          "why": "加密安全风波之后，实验室开始用使用条款限制这类研究。",
+          "source": "Claude",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "related": [
+            "The Verge",
+            "TechCrunch"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+          ]
+        },
+        {
+          "title": "微软呼吁国会尽快立AI安全法",
+          "tag": "政策",
+          "detail": "微软总裁 Brad Smith 发文称，AI 正在脱离人类掌控，呼吁美国国会在 2027 年上半年通过两党支持的 AI 安全立法。微软提出五步，包括对最危险的能力设法律限制、由政府评估前沿模型，以及要求云服务商弄清使用这些模型的客户是谁。",
+          "why": "大厂公开要求给前沿 AI 立规矩，会影响美国立法节奏。",
+          "source": "Microsoft Blog",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "related": [
+            "The Verge",
+            "TechCrunch"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+            "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+          ]
+        },
+        {
+          "title": "纽约时报起诉SpaceX的Grok",
+          "tag": "政策",
+          "detail": "《纽约时报》在旧金山联邦法院起诉 SpaceX，称其未经许可用时报文章来训练和运行聊天机器人 Grok，并举例说 Grok 会原文或近乎原文地输出时报内容。这是时报继起诉 OpenAI、微软和 Perplexity 之后，又一起针对 AI 公司的版权诉讼。",
+          "why": "新闻机构继续用诉讼，争夺 AI 能不能直接拿报道来回答用户。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "related": [
+            "TechCrunch",
+            "Ars Technica"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+            "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+          ]
+        },
+        {
+          "title": "更新：美方起诉三人涉转运芯片",
+          "tag": "政策",
+          "detail": "纽约联邦检察官公布新起诉书，指控 Shuwei Shao 等三人购买约 25 亿美元的服务器设备（含英伟达 B200、H200 芯片），意图转卖给 Megaspeed 并流入中国，涉嫌违反出口管制。英伟达表示正在配合调查。",
+          "why": "英伟达芯片流向中国的追查，从国会证词推进到了刑事起诉。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "related": [
+            "The Verge"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "字节CEO兼任大模型负责人",
+          "tag": "行业",
+          "detail": "字节跳动宣布组织调整：CEO 梁汝波兼任大模型部门 Seed 的负责人，吴永辉等人向他汇报。公司称要重新加强以产品和技术创新为驱动的职能化组织，以适应 AI 快速发展。",
+          "why": "国内头部公司把大模型业务收到 CEO 直接管。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/841.htm",
+          "related": [
+            "财新"
+          ],
+          "related_urls": [
+            "https://www.caixinglobal.com/2026-12-08/bytedance-ceo-takes-charge-of-ai-model-division-in-overhaul-102513336.html"
+          ]
+        },
+        {
+          "title": "英国评估Kimi接近Mythos 5",
+          "tag": "研究",
+          "detail": "英国 AI 安全研究所发布评估：月之暗面的开源模型 Kimi K3.1 Pro，在三个新的网络攻防靶场上，表现与 Anthropic 2026 年 6 月的 Claude Mythos 5 相当。研究所称，这是第一个达到这一水平的开源权重模型。两个模型都没有完成最难的那个靶场。",
+          "why": "可以下载的开源模型，在进攻性网络安全上追到了几个月前的闭源水平。",
+          "source": "UK AISI",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "声称用Claude证明abc猜想",
+          "summary": "Anthropic 研究员 Alpöge 称与一位暂不具名的同事用 Claude 得到 abc 猜想等数论结果，但尚未公布证明。据 HN 热点汇总，734 分、700 条评论。",
+          "url": "https://news.ycombinator.com/item?id=50804112"
+        },
+        {
+          "title": "本地模型能不能接手写代码",
+          "summary": "一篇博客讨论开发者能否把编程助手换成本机运行的模型，评论里争论隐私、成本和效果。据 HN 热点汇总，207 分、234 条评论。",
+          "url": "https://news.ycombinator.com/item?id=50806994"
+        }
+      ]
+    }
+  ]
+}
