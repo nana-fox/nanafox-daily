@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-10/",
+  "url": "/daily/2026-12-11/",
   "tldr": [
     {
-      "title": "Claude 上线 Explore 页面，可以浏览别人分享的小工具、看板和文档，再改成自己的版本。",
+      "title": "Claude 的主动型工作助手 Duet 结束测试，在 150 多个国家向付费用户开放，不用再排队。",
       "text": ""
     },
     {
-      "title": "OpenAI 发布报告（自报）：回答一次典型的 ChatGPT 提问约用 0.33 瓦时电，大约相当于电视开 15 秒。",
+      "title": "《时代》周刊评选 Anthropic CEO Dario Amodei 为 2026 年度人物。",
       "text": ""
     },
     {
-      "title": "谷歌把面向企业的 Gemini 智能体推向全球，同时推出可以当“AI 同事”的 Minis。",
+      "title": "DeepSeek 据报道正寻求约 2500 亿美元估值在上海上市，比两个月前的融资估值高出近两倍。",
       "text": ""
     }
   ]
