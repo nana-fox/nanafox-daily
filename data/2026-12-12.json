@@ -1,0 +1,197 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-12",
+  "brand": "",
+  "tldr": [
+    "OpenAI 发布新旗舰 GPT-6.3 Astra，第一次能直接听音频、看视频；付费订阅可用量是上一代的 3 倍，API 价格不变。",
+    "Anthropic 更新风险报告，把“AI 自动改进 AI”的灾难性风险从“低”上调为“不确定”，内部 Model 7 已越过其预警线。",
+    "MiniMax 宣布内部模型 MIM 开始小范围内测，只向受信任的科研机构、企业和研究人员开放。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "OpenAI发布GPT-6.3 Astra",
+          "tag": "模型发布",
+          "detail": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，距上一代 GPT-6.2 Astra 不到一个月。它第一次能直接处理声音和视频，不用先转成文字稿或截图；Codex 和 API 新增“持续模式”，可以在一个任务上连续工作数小时，有时超过一天。ChatGPT Plus、Pro、Business 用户的可用量是 6.2 的 3 倍，API 价格不变。独立评测机构 Artificial Analysis 给它的智能指数打了 64 分，排第二，只比 Claude Fable 5.2 低 1 分。",
+          "why": "同样的订阅能用更多次，写代码、分析视频的成本也更低。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "related": [
+            "Artificial Analysis",
+            "HN 945分",
+            "The Decoder",
+            "Arena 编程榜第一"
+          ],
+          "related_urls": [
+            "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+            "https://news.ycombinator.com/item?id=50857431",
+            "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+            "https://x.com/arena/status/2131473765905363080"
+          ]
+        },
+        {
+          "title": "Thinking Machines放出基础版小模型",
+          "tag": "开源",
+          "detail": "Thinking Machines 发布 Inkling 2 Mini Base，这是开源小模型 Inkling 2 Mini 在接受“助手训练”之前的基础版本，权重以 Apache 2.0 许可证公开，可在 Hugging Face 和 Tinker 上下载使用。基础模型不会像聊天助手那样回答问题，只是接着你给的文字往下写，研究者可以借此观察，后续训练如何塑造模型的性格和行为。",
+          "why": "想研究模型为什么会这样说话、这样行事的人，多了一个可以免费上手的小模型。",
+          "source": "Thinking Machines",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+          "related": [
+            "@thinkymachines",
+            "Hugging Face"
+          ],
+          "related_urls": [
+            "https://x.com/thinkymachines/status/2131512385060155713",
+            "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "OpenFace：给开源模型建永久存档",
+          "tag": "开源",
+          "detail": "OpenFace 是一个为开源 AI 模型和数据集做长期备份的项目。它用 BitTorrent（一种点对点分享文件的技术）把模型分散保存在志愿者的电脑上，没有中心存储，任何人都能架设镜像；下载时会用校验值核对文件是否完整。项目采用 MIT 许可证，声明为非商业用途。",
+          "why": "开源模型如果从原平台下架或被限制下载，社区仍能找到备份。",
+          "source": "OpenFace",
+          "url": "https://openface.co/",
+          "related": [
+            "HN 839分"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=50850418"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Anthropic研究：AI或在2028年底前超越人类专家",
+          "tag": "研究",
+          "detail": "Anthropic 网站发布一篇由六位作者完成的研究，用经济学模型模拟了 219 种情景，考察 AI 能否走向“递归自我改进”（AI 自己动手造出更强的下一代 AI）。所有情景里，未来两年 AI 能力的提升速度都快于 2026 年；多数情景在 2028 年底前后达到作者认为可能超过最优秀人类专家的水平。作者声明观点不代表 Anthropic，并强调数字很不确定，而且这些推演没有考虑主动放慢进度的措施。",
+          "why": "这是实验室内部对 AI 何时大幅加速的一次量化推演，结论很大胆，但作者自己也打了问号。",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "related": [
+            "The Decoder"
+          ],
+          "related_urls": [
+            "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Anthropic上调AI自我改进风险评级",
+          "tag": "政策",
+          "detail": "Anthropic 更新 8 月发布的风险报告。它把“AI 自动推进 AI 研发”（用 AI 训练下一代 AI）带来的灾难性风险，从“低”改为“不确定”，理由之一是内部最新模型 Model 7 已越过公司的预警线；公司还表示，目前没有任何前沿模型开发商的安全措施足以挡住最顶尖的攻击者窃取模型。模型偏离人类意图的风险仍评为“低”，但比 8 月有所上升。",
+          "why": "头部实验室开始公开承认，AI 帮助研发 AI 的风险已经难以判断。",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "related": [
+            "The Decoder",
+            "HN"
+          ],
+          "related_urls": [
+            "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+            "https://news.ycombinator.com/item?id=50850547"
+          ]
+        },
+        {
+          "title": "密码学家联名呼吁开放模型使用权",
+          "tag": "政策",
+          "detail": "一批密码学研究人员发表公开信，呼吁 Anthropic 和 OpenAI 改变做法：两家公司此前因 AI 发现某些加密算法存在弱点，限制用自家模型研究常用加密的安全性。联名者希望两家在防止滥用的前提下，让密码学研究者用上最先进的模型。信中的理由是，攻击者可以用其他模型寻找同样的弱点，只限制防守一方反而可能让攻击者占上风。签名者包括斯坦福大学的 Dan Boneh 等研究者，均以个人身份签署。",
+          "why": "AI 既能帮人找出加密漏洞，也可能被用来攻击，研究者和 AI 公司在如何开放上出现分歧。",
+          "source": "密码学研究人员公开信",
+          "url": "https://cryptography-letter.ai",
+          "related": [
+            "HN 320分"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=50852427"
+          ]
+        },
+        {
+          "title": "马里兰州因AI网络攻击宣布紧急状态",
+          "tag": "政策",
+          "detail": "马里兰州州长 Wes Moore 宣布全州进入紧急状态，以应对近期一系列被称为“AI 驱动”的网络安全事件，其中包括该州失业保险系统遭攻击后暂时下线。紧急状态让州政府可以更快调整规定、调动资源，并请马里兰州国民警卫队协助防护。州政府提醒居民警惕诈骗和钓鱼信息，只通过官方渠道办理福利业务。",
+          "why": "AI 被攻击者用来更快找到系统漏洞，政府部门开始按紧急事件来应对。",
+          "source": "马里兰州州长办公室",
+          "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "MiniMax内部模型MIM定向开放",
+          "tag": "模型发布",
+          "detail": "据量子位报道，MiniMax 宣布内部模型 MIM（MiniMax Internal Model）开始小范围内测，只向受信任的科研机构、企业和研究人员开放。MiniMax 称，研发 M4 时发现模型在部分前沿研究上的能力超出预期，因此采取分级发布：M4 面向公众，部分仍需评估的科研能力通过 MIM 定向开放。MiniMax 披露，MIM 在密码学挑战中解出了 55 个此前没有公开解的实例（自报）。",
+          "why": "继 Anthropic、OpenAI 之后，国内公司也开始把能力更强的内部模型只交给专业研究者。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516558.html"
+        },
+        {
+          "title": "商汤开源实时交互数字人模型",
+          "tag": "开源",
+          "detail": "据量子位报道，商汤开源实时交互数字人生成模型 SenseNova Realita，并同步上线 API。只需一张照片，就能实时生成人物说话、做动作的视频；播放过程中还能随时发送新的动作指令，比如挥手、比心，画面不用停下来重新生成。量子位援引商汤的测试称，模型可以连续稳定生成超过 24 小时。",
+          "why": "AI 视频从“先写好再等成片”，变成可以边播边改，适合直播和虚拟陪伴。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "related": [
+            "GitHub"
+          ],
+          "related_urls": [
+            "https://github.com/OpenSenseNova/SenseNova-Realita"
+          ]
+        },
+        {
+          "title": "OpenAI据报在上海设首家大陆子公司",
+          "tag": "市场",
+          "detail": "据路透社报道，OpenAI 在上海设立一家供应链管理公司 Aolian，这是它在中国大陆的第一家子公司，背景是 OpenAI 向消费电子领域扩展（据报道）。",
+          "why": "OpenAI 首次在中国大陆设立子公司，落点是为消费电子做供应链管理。",
+          "source": "Reuters（据 Techmeme）",
+          "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261211/p4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "TRACE 法案会不会扼杀开源模型",
+          "summary": "一篇文章质疑 Anthropic CEO Dario Amodei 借 TRACE 法案打压开源大模型，并提到两位提案议员与 Anthropic 的资金关联；HN 上约 1700 分、860 多条评论。法案本身已在 12 月 11 日刊出。"
+        }
+      ]
+    }
+  ]
+}
