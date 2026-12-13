@@ -1,0 +1,59 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-14",
+  "brand": "",
+  "tldr": [
+    "OpenAI 负责 Codex 的 Tibo 确认，GPT-6.3 Astra 给订阅用户的 3 倍用量是永久的，不是限时优惠。",
+    "据报道 OpenAI 11 月多数收入目标没有完成，HN 上的讨论超过 160 条评论，不少人认为 GPT-6.3 可能帮它扳回局面。",
+    "一篇研究估算，AI 大约每 15 天就能生成相当于整个公开互联网的文字量，HN 上近 300 分，争论这些文字到底有没有人看。"
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：Astra三倍用量永久",
+          "tag": "模型发布",
+          "detail": "GPT-6.3 Astra 发布时，OpenAI 称付费订阅用户的可用量是上一代的 3 倍。有用户在 X 上表示希望这份加量能保留下来，OpenAI 负责 Codex 的 Tibo 12 月 13 日回复确认：3 倍用量在 GPT-6.3 Astra 上是永久的。",
+          "why": "订阅用户可以放心多用高强度推理，不用担心加量之后被收回。",
+          "source": "@thsottiaux",
+          "url": "https://x.com/thsottiaux/status/2131981965352116608",
+          "related": [
+            "TestingCatalog",
+            "OpenAI 发布页"
+          ],
+          "related_urls": [
+            "https://x.com/testingcatalog/status/2132025044423549284",
+            "https://openai.com/index/introducing-gpt-6-3-astra"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "OpenAI 收入放缓引讨论",
+          "summary": "据报道，OpenAI 11 月多数收入目标没有完成，企业客户收入环比只增长约 1%。HN 上 200 多分、160 多条评论，讨论原因是降价、上一代模型反响平平，还是竞争加剧；也有人认为 GPT-6.3 可能扭转局面。"
+        },
+        {
+          "title": "AI 写的文字比人还多？",
+          "summary": "研究机构 SID 估算，2026 年 AI 大约每 15 天就能生成相当于整个公开互联网的文字量；HN 上近 300 分、200 多条评论，不少人质疑大量 AI 输出没人阅读，也有人质疑数据来源。"
+        },
+        {
+          "title": "AI 智能体破解 HDMI 防复制",
+          "summary": "安全研究员借助 AI 智能体，从 303 款显示器的公开固件中找出 12 把 HDCP（HDMI 视频防复制技术）私钥，HN 上 340 多分，争论这种防复制技术是否早该取消。"
+        },
+        {
+          "title": "减少 AI 界面的“廉价感”",
+          "summary": "一个给 Claude Code 和 Codex 用的设计技能 No Slop UI，专门纠正 AI 生成界面常见的毛病，比如信息被卡片挤到屏幕外；HN 上近 200 分、130 多条评论。"
+        }
+      ]
+    }
+  ]
+}

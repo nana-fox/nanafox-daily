@@ -1,6 +1,13 @@
 {
   "issues": [
     {
+      "day": "2026-12-14",
+      "title": "AI 前沿日报",
+      "url": "/daily/2026-12-14/",
+      "summary": "OpenAI 负责 Codex 的 Tibo 确认，GPT-6.3 Astra 给订阅用户的 3 倍用量是永久的，不是限时优惠。",
+      "count": 5
+    },
+    {
       "day": "2026-12-13",
       "title": "AI 前沿日报",
       "url": "/daily/2026-12-13/",
