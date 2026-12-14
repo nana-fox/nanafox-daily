@@ -1,6 +1,13 @@
 {
   "issues": [
     {
+      "day": "2026-12-15",
+      "title": "AI 前沿日报",
+      "url": "/daily/2026-12-15/",
+      "summary": "OpenAI 推出 Skydive：在 Mac 上用说话或打字指挥 ChatGPT 实时操作电脑，官方自报比原来的电脑操作快 17 倍。",
+      "count": 16
+    },
+    {
       "day": "2026-12-14",
       "title": "AI 前沿日报",
       "url": "/daily/2026-12-14/",
