@@ -1,0 +1,264 @@
+{
+ "title": "AI 前沿日报",
+ "eyebrow": "DAILY AI BRIEFING",
+ "date": "2026-12-17",
+ "brand": "",
+ "tldr": [
+  "谷歌发布网络安全专用模型 Gemini Titanium：早期测试的安全研究员用它在 48 小时内发现并上报了 100 多个零日漏洞（自报），目前只向经过审核的合作方开放。",
+  "谷歌推出能边看、边听、边说的 Gemini Live Duplex 1，Meta 发布 Muse Video 2 和 Muse Image 2，AI 语音对话和视频生成同日升温。",
+  "美国四个州的总检察长起诉 OpenAI、Anthropic、谷歌、Meta 及多家中国 AI 公司，要求在安全得到独立验证前暂停推出新的高风险 AI 系统。"
+ ],
+ "sections": [
+  {
+   "heading": "🔥 模型发布与评测",
+   "accent": "#f97316",
+   "style": "cards",
+   "items": [
+    {
+     "title": "谷歌发布网络安全模型 Gemini Titanium",
+     "tag": "模型发布",
+     "detail": "谷歌发布首个专门用于网络安全防御的前沿模型 Gemini Titanium，用来帮防守方更快找出并修补软件漏洞。官方称，早期拿到模型测试的安全研究员在 48 小时内用它发现并上报了 100 多个零日漏洞（此前未知的漏洞），结果均为自报；模型只向通过额外审核的合作方开放，谷歌内部团队也已开始使用。",
+     "why": "AI 既在被攻击者用来自动化入侵，也在成为防守方找漏洞的工具，但最强的防御模型目前并不对公众开放。",
+     "source": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "related": [
+      "TechCrunch",
+      "@GoogleDeepMind"
+     ],
+     "related_urls": [
+      "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "https://x.com/GoogleDeepMind/status/2133231054593167371"
+     ]
+    },
+    {
+     "title": "谷歌推出可同时听说的 Gemini Live Duplex 1",
+     "tag": "模型发布",
+     "detail": "谷歌发布两款实时语音对话模型：Gemini Live Duplex 1 是谷歌首个“全双工”模型，能同时看画面、听你说话并开口回应，你可以随时插话，不用等它说完；Gemini Live 1 则是面向语音助手产品的升级版，支持 70 多种语言。两款模型都能在 Google AI Studio 试用，Gemini Live 1 已在手机版 Gemini 应用的 Live 中上线。",
+     "why": "和 AI 语音对话更接近和真人聊天，开发语音助手的成本也会因为缓存输入打折而降低。",
+     "source": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "related": [
+      "Artificial Analysis",
+      "@OfficialLoganK"
+     ],
+     "related_urls": [
+      "https://x.com/ArtificialAnlys/status/2133291149771334036",
+      "https://x.com/OfficialLoganK/status/2133291819282886742"
+     ]
+    },
+    {
+     "title": "Meta 发布 Muse Video 2 和 Muse Image 2",
+     "tag": "模型发布",
+     "detail": "Meta 发布新一代视频模型 Muse Video 2 和图像模型 Muse Image 2。Muse Video 2 可以用文字、图片、视频或音频作为参考，一次生成最长 30 秒、带同步声音的视频，也能把多个镜头串起来、延长或修改已有视频；两款模型都可在 Muse 应用和 Meta 的模型 API 中使用。第三方 Arena 的视频榜单显示，Muse Video 2 在文生视频等榜单位列第一。",
+     "why": "AI 视频从生成单个片段，走向按一个想法做出多镜头的完整短片。",
+     "source": "Meta AI",
+     "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+     "related": [
+      "The Verge",
+      "Arena"
+     ],
+     "related_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
+      "https://x.com/arena/status/2133330905263702017"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "🤖 Agent 与 AI 编程",
+   "accent": "#10b981",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Nous Research 推出 Hermes 手机版",
+     "tag": "Agent",
+     "detail": "Nous Research 的开源智能体 Hermes 推出 iOS 和 Android 手机应用。你可以在手机上让它调研、写作、写代码和做自动化，用一句话设置定时任务，连接邮箱、聊天等工具；它不绑定某一家模型，可以在 Nous Portal、ChatGPT、Anthropic、Google 等之间切换，也能连接云端或自己电脑上运行的 Hermes。",
+     "why": "开源智能体开始走向手机，出门在外也能让它接着替你干活。",
+     "source": "Nous Research",
+     "url": "https://hermesagent.com/mobile",
+     "related": [
+      "@NousResearch"
+     ],
+     "related_urls": [
+      "https://x.com/NousResearch/status/2133245112713109840"
+     ]
+    },
+    {
+     "title": "Claude for Outlook 全面开放",
+     "tag": "Agent",
+     "detail": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，至此 Claude 已进入 Outlook、Excel、PowerPoint 和 Word。它能帮你浏览未读邮件、起草回复，并记住你对草稿风格的意见；同时 Word 里的修订改为集中列出、方便逐条接受或拒绝，PowerPoint 也更擅长按公司模板做幻灯片。",
+     "why": "日常办公软件里可以直接用 Claude 处理邮件、改合同和做演示文稿。",
+     "source": "Anthropic",
+     "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+     "related": [
+      "@claudeai"
+     ],
+     "related_urls": [
+      "https://x.com/claudeai/status/2133249367868092649"
+     ]
+    },
+    {
+     "title": "Codex 桌面版默认改为“替我审批”",
+     "tag": "AI 编程",
+     "detail": "OpenAI 宣布，Codex 桌面版从即日起默认使用“Approve for me”（替我审批）这一审批设置；如果你本人或企业管理员之前已经选过审批设置，则保持不变。用 ChatGPT 账号登录时，自动审查不计入使用额度。",
+     "why": "编程智能体默认更少打断你确认，但企业用户要留意默认权限是否符合自己的安全要求。",
+     "source": "@OpenAIDevs",
+     "url": "https://x.com/OpenAIDevs/status/2133268232807358505"
+    },
+    {
+     "title": "可以用 Claude 账号注册第三方插件",
+     "tag": "Agent",
+     "detail": "Anthropic 推出测试版功能：当 Claude 在对话中推荐某个插件时，新用户可以直接用自己的 Claude 账号注册或登录该插件，不必再单独注册。插件开发者也可以在自己的应用或网站登录页加入“用 Claude 登录”，目前 Airtable、Vercel、Zapier 等已支持。",
+     "why": "给 Claude 加插件少一步注册，开发者也更容易获得新用户。",
+     "source": "Claude",
+     "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+     "related": [
+      "9to5Mac（据 Techmeme）"
+     ],
+     "related_urls": [
+      "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "📱 产品与应用",
+   "accent": "#3b82f6",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Windows 版 Gemini 应用上线桌面快捷功能",
+     "tag": "产品",
+     "detail": "谷歌在 Windows 版 Gemini 应用中加入桌面功能：按 Alt+G 可以在任何应用上方呼出迷你聊天窗，把当前窗口分享给 Gemini 寻求即时帮助，还可以连接本地文件夹，直接在电脑上整理和编辑文件。谷歌称后续还会继续为 Windows 推出更多桌面能力。",
+     "why": "Windows 用户不用切换窗口，就能随时叫出 Gemini 帮忙。",
+     "source": "@GeminiApp",
+     "url": "https://x.com/GeminiApp/status/2133248076739661946"
+    }
+   ]
+  },
+  {
+   "heading": "📄 论文与研究",
+   "accent": "#8b5cf6",
+   "style": "cards",
+   "items": [
+    {
+     "title": "360°-JEPA 让模型看懂全景图",
+     "tag": "论文",
+     "detail": "Hugging Face 每日论文榜首的 360°-JEPA（221 赞）研究 360 度全景图：相机倾斜时，普通视觉模型在全景图上的表现会明显下降。作者不设计专门的球面算子，而是让普通视觉模型通过预测旋转前后画面的对应关系来学习全景几何；作者称一次无需标注的训练约需 1.5 个 GPU 小时，并在测试的 16 个模型中提升了 15 个（自报）。",
+     "why": "全景相机、VR 和机器人视觉场景里，现成的视觉模型有望用较低成本变得更可靠。",
+     "source": "Hugging Face 论文页",
+     "url": "https://huggingface.co/papers/2612.22573"
+    },
+    {
+     "title": "Physical Intelligence 发布机器人模型 π1",
+     "tag": "模型发布",
+     "detail": "机器人 AI 公司 Physical Intelligence 发布机器人基础模型 π1，把机器人的动作和图片、视频、语言一样，作为预训练的核心数据之一。同一天，据 Forbes 援引消息人士报道，该公司完成 15 亿美元融资，估值 206 亿美元（据报道）。",
+     "why": "机器人“大脑”继续获得大额投入，通用机器人离实用又近一步。",
+     "source": "Techmeme（Physical Intelligence）",
+     "url": "https://www.techmeme.com/261216/p57#a261216p57",
+     "related": [
+      "Forbes 融资报道（据 Techmeme）"
+     ],
+     "related_urls": [
+      "https://www.techmeme.com/261216/p61#a261216p61"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "💼 行业·投融资·政策",
+   "accent": "#eab308",
+   "style": "cards",
+   "items": [
+    {
+     "title": "美国四州起诉多家中美 AI 公司",
+     "tag": "政策",
+     "detail": "据 TechCrunch 和 The Verge，罗德岛、肯塔基、新墨西哥、新罕布什尔四个州的总检察长起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX，以及阿里巴巴、DeepSeek、月之暗面、智谱等中国公司，称它们开发自己无法可靠控制的系统、危及公众。诉状请求法院在新的高风险 AI 系统安全性得到独立验证之前，暂停其开发和发布；各州依据的是公共妨害、过失等既有法律原则。",
+     "why": "美国州政府开始直接用诉讼挑战前沿 AI 的开发节奏，可能影响新模型的发布。",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "related": [
+      "The Verge"
+     ],
+     "related_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+     ]
+    },
+    {
+     "title": "谷歌付 10 亿美元和解，学校可关闭搜索 AI",
+     "tag": "政策",
+     "detail": "据 TechCrunch 和 The Verge，谷歌与美国联邦贸易委员会（FTC）达成和解，同意支付 10 亿美元，这是美国儿童在线隐私保护法（COPPA）下迄今最大的和解金额。作为和解的一部分，谷歌将允许中小学管理员选择不带 AI 概览、AI 模式等功能的搜索版本，家长也可以控制孩子能否使用 AI 功能，相关改动将在未来几个月陆续推出。",
+     "why": "学校和家长以后可以让孩子使用没有 AI 生成内容的谷歌搜索。",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "related": [
+      "The Verge"
+     ],
+     "related_urls": [
+      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+     ]
+    },
+    {
+     "title": "Cognition 收购安全公司 Zellic",
+     "tag": "并购",
+     "detail": "AI 编程智能体 Devin 的开发商 Cognition 宣布收购安全公司 Zellic，交易同时包括 Zellic 分拆出的自动化应用安全智能体 V12，交易金额未披露。这是 Cognition 不到两个月内的第二笔网络安全收购；公司称，未来 6 到 12 个月每家公司面临的最紧迫威胁都是网络安全。",
+     "why": "AI 攻击增多，编程工具公司正把安全能力纳入自家产品。",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "related": [
+      "@cognition"
+     ],
+     "related_urls": [
+      "https://x.com/cognition/status/2133261022601544130"
+     ]
+    },
+    {
+     "title": "Anthropic 与 Arm 共建智能体操控硬件标准",
+     "tag": "行业",
+     "detail": "Anthropic 宣布与 Arm 合作推进“模型硬件标准”（MHS），这是一套让 AI 智能体安全操作传感器、机器人等实体设备的规范，目前处于研究预览阶段。英飞凌、Universal Robots、AWS 等芯片、机器人和云厂商正在把该标准接入自己的产品。",
+     "why": "AI 智能体将来可能直接操作实验室仪器和工厂设备，统一标准有助于控制安全风险。",
+     "source": "Anthropic",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    }
+   ]
+  },
+  {
+   "heading": "🇨🇳 国内动态",
+   "accent": "#ef4444",
+   "style": "cards",
+   "items": [
+    {
+     "title": "字节发布视频模型 Seedance 2.6",
+     "tag": "模型发布",
+     "detail": "据量子位，字节在火山引擎 FORCE 大会上发布新一代视频生成模型 Seedance 2.6，分为旗舰版和 Flash 版；相比上一代 2.5，在基础表现、创意发挥和参考能力上都有提升，视频编辑、延长等任务也有进步。同一场大会上，字节还首次展示了世界模型 Seed-World 1.0 Preview，给它一张图片就能走进画面里的世界。",
+     "why": "国产 AI 视频在运镜、表演和多镜头剪辑上继续向专业影视制作靠拢。",
+     "source": "量子位",
+     "url": "https://www.qbitai.com/2026/12/517567.html"
+    }
+   ]
+  },
+  {
+   "heading": "💬 讨论热点",
+   "accent": "#ec4899",
+   "style": "bullets",
+   "items": [
+    {
+     "title": "Gemini Titanium 引发热议",
+     "summary": "谷歌网络安全模型 Gemini Titanium 在 HN 上 600 多分、290 多条评论，讨论集中在只向审核过的合作方开放是否合理，以及强大的攻防能力会不会被滥用。"
+    },
+    {
+     "title": "AI 写完整 CT 报告仍常出错",
+     "summary": "一位放射科医生搭建的独立测试显示，前沿模型做单项判断时表现出色，但让它们写完整的 CT 报告时，八成以上的报告存在重大错误；HN 上 550 多分、330 多条评论，讨论 AI 离替代放射科医生还有多远。"
+    },
+    {
+     "title": "AI 攻击工具让旧安全欠账集中爆发",
+     "summary": "安全记者 Krebs 撰文称，易用的 AI 自动化攻击平台让企业和政府近期遭遇大量入侵，攻击者靠的多是快速找出已知漏洞和配置错误；HN 上约 500 分、近 290 条评论。保险公司 Allstate 也发布声明称，过去几周几乎持续遭到 AI 工具攻击。"
+    },
+    {
+     "title": "Skydive 的开源替代品走红",
+     "summary": "开源项目 Opensky 自称是 OpenAI Skydive 的替代品，支持用语音或文字控制 Mac、Windows 和 Linux 桌面，HN 上 400 多分；有用户质疑是否真的需要一种全新的电脑操作方式，相关帖子被奥尔特曼转发。"
+    }
+   ]
+  }
+ ]
+}

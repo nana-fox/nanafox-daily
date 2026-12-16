@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-16/",
+  "url": "/daily/2026-12-17/",
   "tldr": [
     {
-      "title": "谷歌发布 Gemini Decision 2：专门做判断打分的模型，能直接看图片、音频、视频，速度更快、价格不变。",
+      "title": "谷歌发布网络安全专用模型 Gemini Titanium：早期测试的安全研究员用它在 48 小时内发现并上报了 100 多个零日漏洞（自报），目前只向经过审核的合作方开放。",
       "text": ""
     },
     {
-      "title": "Google Research 证明哈希表（程序里最常用的查表结构）离不开随机性，解开了一个悬了约 35 年的理论难题。",
+      "title": "谷歌推出能边看、边听、边说的 Gemini Live Duplex 1，Meta 发布 Muse Video 2 和 Muse Image 2，AI 语音对话和视频生成同日升温。",
       "text": ""
     },
     {
-      "title": "OpenAI 在数学仓库新增手稿，声称证明了 Beal 猜想，并由此给出费马大定理的新证明，尚待学界检验。",
+      "title": "美国四个州的总检察长起诉 OpenAI、Anthropic、谷歌、Meta 及多家中国 AI 公司，要求在安全得到独立验证前暂停推出新的高风险 AI 系统。",
       "text": ""
     }
   ]
