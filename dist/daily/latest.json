@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-17/",
+  "url": "/daily/2026-12-18/",
   "tldr": [
     {
-      "title": "谷歌发布网络安全专用模型 Gemini Titanium：早期测试的安全研究员用它在 48 小时内发现并上报了 100 多个零日漏洞（自报），目前只向经过审核的合作方开放。",
+      "title": "Mistral 联手英伟达发布开源权重模型 Mistral 5 Nano 与 Flash：第三方榜单显示 Flash 成为中国以外综合分最高的开源模型，但自定义商业许可引发社区争议。",
       "text": ""
     },
     {
-      "title": "谷歌推出能边看、边听、边说的 Gemini Live Duplex 1，Meta 发布 Muse Video 2 和 Muse Image 2，AI 语音对话和视频生成同日升温。",
+      "title": "Anthropic 发布分子生物学候选发现开放目录 Claude Conjectures 并设最高 1 亿美元资助；同时给 Claude 桌面版上线了全系统语音输入功能 Quick Write。",
       "text": ""
     },
     {
-      "title": "美国四个州的总检察长起诉 OpenAI、Anthropic、谷歌、Meta 及多家中国 AI 公司，要求在安全得到独立验证前暂停推出新的高风险 AI 系统。",
+      "title": "美商务部长在参议院听证会称数周内拟推受限芯片“定位并远程锁死”新规；市场认为表态未超预期，英伟达单日大涨 11.75%，同期美光宣布投 250 亿美元在纽约建 HBM 封装厂。",
       "text": ""
     }
   ]

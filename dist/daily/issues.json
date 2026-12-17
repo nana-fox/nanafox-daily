@@ -1,6 +1,13 @@
 {
   "issues": [
     {
+      "day": "2026-12-18",
+      "title": "AI 前沿日报",
+      "url": "/daily/2026-12-18/",
+      "summary": "Mistral 联手英伟达发布开源权重模型 Mistral 5 Nano 与 Flash：第三方榜单显示 Flash 成为中国以外综合分最高的开源模型，但自定义商业许可引发社区争议。",
+      "count": 20
+    },
+    {
       "day": "2026-12-17",
       "title": "AI 前沿日报",
       "url": "/daily/2026-12-17/",
