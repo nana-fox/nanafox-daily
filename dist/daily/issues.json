@@ -1,6 +1,13 @@
 {
   "issues": [
     {
+      "day": "2026-12-22",
+      "title": "AI 前沿日报",
+      "url": "/daily/2026-12-22/",
+      "summary": "Claude Opus 5.6 登顶",
+      "count": 16
+    },
+    {
       "day": "2026-12-21",
       "title": "AI 前沿日报",
       "url": "/daily/2026-12-21/",
