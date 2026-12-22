@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-22/",
+  "url": "/daily/2026-12-23/",
   "tldr": [
     {
-      "title": "Claude Opus 5.6 登顶",
-      "text": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，价格不变，第三方综合评测升至第一，但部分高风险提问会被自动换回旧模型回答。"
+      "title": "Mistral 成立科研团队",
+      "text": "Mistral 成立面向科学研究的 Mistral Discovery 团队，主张科研人员应能公开使用前沿 AI，HN 上超过 1200 赞。"
     },
     {
-      "title": "OpenAI 把最强模型先给伙伴",
-      "text": "新计划 Voyager 让少数企业和研究机构提前用上未公开发布的 GPT-Ada，物理学家用它推进了两个老难题。"
+      "title": "Claude 限制继续发酵",
+      "text": "有开发者发现 Claude 连写分词器都拒绝，Anthropic 又说明 Opus 5.6 在自助 API 上默认保留数据 30 天，不少用户讨论弃用。"
     },
     {
-      "title": "芯片出口管制法案送抵总统",
-      "text": "美国众议院以 331 比 0 通过芯片出口管制一揽子法案，参众两院均一致通过，下一步等特朗普签署。"
+      "title": "Kimi 推出首个 Flash 模型",
+      "text": "月之暗面发布 Kimi K3.2 Flash，主打更快、更便宜的日常任务，API 和模型权重将在未来几周放出。"
     }
   ]
 }
