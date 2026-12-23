@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-23/",
+  "url": "/daily/2026-12-24/",
   "tldr": [
     {
-      "title": "Mistral 成立科研团队",
-      "text": "Mistral 成立面向科学研究的 Mistral Discovery 团队，主张科研人员应能公开使用前沿 AI，HN 上超过 1200 赞。"
+      "title": "智谱开源 GLM-5.4",
+      "text": "智谱放出首款基于循环 Transformer 架构的旗舰模型权重，主打通用编程，在 X 获近 8 千赞并冲上 HN 热门。"
     },
     {
-      "title": "Claude 限制继续发酵",
-      "text": "有开发者发现 Claude 连写分词器都拒绝，Anthropic 又说明 Opus 5.6 在自助 API 上默认保留数据 30 天，不少用户讨论弃用。"
+      "title": "奥特曼呼吁设联邦 AI 机构",
+      "text": "Sam Altman 提议由美国联邦机构监管少数头部实验室并限制 AI 智能上限；Hugging Face 与 Mozilla 等开源阵营组团赴华盛顿游说反击。"
     },
     {
-      "title": "Kimi 推出首个 Flash 模型",
-      "text": "月之暗面发布 Kimi K3.2 Flash，主打更快、更便宜的日常任务，API 和模型权重将在未来几周放出。"
+      "title": "Claude 争议继续发酵",
+      "text": "Claude 5.6 被曝取消强制保证合法 JSON 输出且失败照常计费，加上开发者集体吐槽过度拒答，在 HN 引发超 2100 赞怒潮。"
     }
   ]
 }
