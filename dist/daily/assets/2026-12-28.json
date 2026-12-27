@@ -1,0 +1,239 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-28",
+  "tldr_heading": "⚡ 今日要点",
+  "tldr": [
+    {
+      "title": "谷歌防 AI 破加密",
+      "text": "DeepMind 为最新 Gemini 加上密码破解防护并更新禁用政策，高危能力再设红线。"
+    },
+    {
+      "title": "AI 芯片法案反转",
+      "text": "特朗普称不会签署国会全票通过的芯片出口管制法案，但允许其按程序自动生效。"
+    },
+    {
+      "title": "AI 网攻波及中美",
+      "text": "AI 攻击工具 ARTEX 致美医院系统下线；国内超 50 家第三方支付机构亦遭 AI 攻击。"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "DeepMind 为 Gemini 加上密码破解防护",
+          "detail": "Google DeepMind 宣布已在最新的 Gemini Carbon 与 Neon 上线专项防护，防止模型被用来破解主流加密算法或削弱加密安全假设，并同步更新禁用政策明令禁止此类用途。",
+          "why": "AI 辅助密码分析风险已达实战门槛，头部模型正集体给高危能力加锁。",
+          "source": "Google DeepMind",
+          "tag": "模型发布",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "related": [
+            "TechCrunch",
+            "The Decoder",
+            "TestingCatalog"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+            "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+            "https://x.com/testingcatalog/status/2137206228300300321"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Mistral 披露 Vibe 编程沙盒遭未授权访问",
+          "detail": "据彭博社报道，法国 AI 公司 Mistral 通知用户称，有不明第三方访问了 11 月 3 日至 4 日创建的部分 Vibe 编程智能体沙盒（隔离运行环境），可能导致源码、文件和会话记录外泄。",
+          "why": "使用云端编程沙盒跑项目时，切勿把敏感密钥或私密代码直接留在临时环境里。",
+          "source": "Bloomberg（据 Techmeme）",
+          "tag": "Agent",
+          "url": "https://www.techmeme.com/261227/p14#a261227p14",
+          "related": [
+            "36氪",
+            "ActuIA"
+          ],
+          "related_urls": [
+            "https://36kr.com/newsflashes/4131088542787074?f=rss",
+            "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+          ]
+        },
+        {
+          "title": "AI Studio 将支持外部编程智能体免费部署",
+          "detail": "Google AI Studio 负责人 Logan Kilpatrick 在 X 宣布，开发者很快能直接从 Antigravity、Codex、Claude Code、Open Code 等外部编程智能体免费一键部署应用到 AI Studio，目前正处早期测试。",
+          "why": "不论你习惯用哪家 AI 写代码，未来都能直接借谷歌平台零成本上线原型。",
+          "source": "@OfficialLoganK",
+          "tag": "Agent",
+          "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+          "related": [
+            "TestingCatalog"
+          ],
+          "related_urls": [
+            "https://x.com/testingcatalog/status/2137240276922155176"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "AI 攻击工具 ARTEX 攻陷美医疗系统",
+          "detail": "据 BleepingComputer 报道，佛州医疗集团 Orlando Health 确认 12 月 20 日遭 AI 攻击工具 ARTEX 入侵，被迫下线部分 IT 系统、医护改用纸笔；《金融时报》称欧美银行与安全团队正高压应对同类攻击。",
+          "why": "AI 自动化网攻工具已冲击现实基础设施，传统安全响应面临前所未有的压力。",
+          "source": "BleepingComputer（据 Techmeme）",
+          "tag": "产品",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "related": [
+            "金融时报（据 Techmeme）"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261227/p7#a261227p7"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：OpenAI 公布完整版 BSD 猜想 AI 证明",
+          "detail": "继上周宣称攻克 BSD 秩猜想后，OpenAI 在官方数学仓库发布新预印本，声称已证明面向有理数域椭圆曲线的完整版（强版）BSD 猜想，总裁 Greg Brockman 等人转发引爆讨论；目前尚未经同行评审。",
+          "why": "若经数学界核验成立，将是 AI 攻克顶尖纯数学难题的里程碑，现阶段仍需审慎看待。",
+          "source": "OpenAI GitHub",
+          "tag": "论文",
+          "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+          "related": [
+            "@gdb",
+            "The Decoder"
+          ],
+          "related_urls": [
+            "https://x.com/gdb/status/2137109245749575957",
+            "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：特朗普称不签芯片出口法案但放行生效",
+          "detail": "仅数日前还表态要签字，特朗普最新称不会签署国会全票通过的对华 AI 芯片出口管制法案，理由是“没必要”且严重损害美中关系，但将允许法案按程序自动生效；据报道白宫还警示该法案可能加剧台海风险。",
+          "why": "政治表态虽出现大反转，但芯片出口收紧法案仍会落地，供应链合规压力不减。",
+          "source": "Reuters",
+          "tag": "政策",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "related": [
+            "TechCrunch",
+            "CNN（据 Techmeme）",
+            "36氪"
+          ],
+          "related_urls": [
+            "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+            "https://www.techmeme.com/261227/p13#a261227p13",
+            "https://36kr.com/newsflashes/4131100060215048?f=rss"
+          ]
+        },
+        {
+          "title": "SK 海力士提前量产下一代 AI 显存 HBM4E",
+          "detail": "SK 海力士官方宣布已完成开发并提前启动 8 层 32GB 版 HBM4E（高带宽内存，AI 芯片核心显存）量产，官方称能效提升超 20%，以抢占下一代 AI 算力芯片的供货先机。",
+          "why": "新一代显存提前量产有助于缓解顶级 AI 芯片带宽与功耗瓶颈，存储竞争再提速。",
+          "source": "SK hynix Newsroom",
+          "tag": "芯片",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "related": [
+            "Bloomberg（据 Techmeme）"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261227/p1#a261227p1"
+          ]
+        },
+        {
+          "title": "AI 科技巨头债券违约保险价格创纪录",
+          "detail": "据《金融时报》报道（付费墙），针对 Oracle、Meta、英伟达等大厂债券的违约保险（用来对冲企业还不上债的金融工具）价格在 12 月创下新高；摩根士丹利数据显示，2026 年此类交易量暴增超 6 倍。",
+          "why": "资本市场开始认真给巨额 AI 算力举债定价，大厂烧钱建数据中心的信用风险正被放大审视。",
+          "source": "Financial Times（据 Techmeme）",
+          "tag": "市场",
+          "url": "https://www.techmeme.com/261227/p11#a261227p11",
+          "related": [
+            "Yahoo Finance"
+          ],
+          "related_urls": [
+            "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "据报道黑客用 AI 攻击逾 50 家国内支付机构",
+          "detail": "据路透社与彭博社援引《财新》报道，黑客利用 AI 工具攻击了与超过 50 家中国第三方支付机构关联的企业结算账户，其中一家公司已蒙受数百万元损失。",
+          "why": "AI 自动化渗透已直接瞄准金融支付结算链路，国内企业接口与风控防护刻不容缓。",
+          "source": "Reuters（援引财新）",
+          "tag": "市场",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+          "related": [
+            "Bloomberg（据 Techmeme）"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261227/p5#a261227p5"
+          ]
+        },
+        {
+          "title": "阿里发布 AI 音乐模型 HappyShrimp 2.0",
+          "detail": "据 The Decoder 与 TechNode 报道，阿里巴巴推出新款 AI 音乐模型 HappyShrimp 2.0，可按参考音频模仿歌手音色与方言口音，单次最长生成 10 分钟歌曲，并支持文字局部改词改曲。",
+          "why": "中文及方言 AI 音乐创作门槛再降，但 API 文档明确要求商用前须取得声音与版权授权。",
+          "source": "The Decoder",
+          "tag": "模型发布",
+          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+          "related": [
+            "TechNode"
+          ],
+          "related_urls": [
+            "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "《生物学中的苦涩教训》：算力在生物领域未必总赢",
+          "summary": "针对“AI 十年内攻克人类疾病”的乐观论调，一篇质疑算力万能论的长文在 HN 获 462 分、480 条评论，激辩 AI 制药的实验与数据瓶颈。",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+        },
+        {
+          "title": "Ask HN：AI 时代你打算怎么创业？",
+          "summary": "一条面向创业者的提问帖在 HN 收获 347 条回复，开发者围绕“模型越强、套壳越难”热议垂直工作流、数据壁垒与分发渠道的生存空间。",
+          "url": "https://news.ycombinator.com/item?id=51063812"
+        },
+        {
+          "title": "“Bash 是编程智能体唯一需要的工具”实测引热议",
+          "summary": "开发者在 240 次测试中发现，去掉专用读写工具、只给模型留命令行后不仅全数过关，输入消耗还降了 20%–38%（HN 117 评）。",
+          "url": "https://ytimesy.com/blog/bash-only"
+        }
+      ]
+    }
+  ],
+  "brand": ""
+}
