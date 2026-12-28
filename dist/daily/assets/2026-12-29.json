@@ -1,0 +1,273 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-29",
+  "tldr_heading": "⚡ 今日要点",
+  "tldr": [
+    {
+      "title": "Codex 手机做 App",
+      "text": "OpenAI 为 Codex Cloud 新增 iPhone/iPad 应用实时预览，手机直接对话生成并试玩，无需配 Xcode。"
+    },
+    {
+      "title": "Claude 暗藏扫描惹争议",
+      "text": "Anthropic 承认 Claude 桌面端曾暗中检测部分用户电脑以反黑产，引爆信任危机后已紧急关闭。"
+    },
+    {
+      "title": "国内人工智能法初审",
+      "text": "《中华人民共和国人工智能法（草案）》提请全国人大常委会初审，共 6 章 81 条明确分级治理。"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：Kimi K3.2 Flash 正式上线 API",
+          "detail": "月之暗面宣布 Kimi K3.2 Flash 正式开放 API，支持百万字级上下文及原生图片、视频输入，主打高性价比编程与智能体任务；官方定价每百万输入词元 0.3 美元。",
+          "why": "把长上下文多模态模型的调用门槛进一步压低，适合高频智能体场景。",
+          "source": "@Kimi_Moonshot",
+          "tag": "模型发布",
+          "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+          "related": [
+            "TestingCatalog"
+          ],
+          "related_urls": [
+            "https://x.com/testingcatalog/status/2137599319574216724"
+          ]
+        },
+        {
+          "title": "Meta 开源音乐分轨模型 Stem Fission",
+          "detail": "Meta 在 GitHub 与 Hugging Face 开源音乐分离模型 Stem Fission，能把一首歌精准拆成主唱、鼓点、贝斯和其他乐器四条音轨；据社区分享，其盲听评分接近原始母带。",
+          "why": "免费开源的高品质分轨工具，音乐创作、翻唱和音频后期都能直接用。",
+          "source": "Meta GitHub",
+          "tag": "开源",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "related": [
+            "HuggingPapers"
+          ],
+          "related_urls": [
+            "https://x.com/HuggingPapers/status/2137610487554572448"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "OpenAI Codex 支持手机生成预览 iOS 应用",
+          "detail": "OpenAI 升级 Codex Cloud，用户在手机或电脑上用文字描述想法，就能在对话旁直接交互预览生成的 iPhone 与 iPad 应用，全程无需配置苹果开发工具 Xcode（真机安装仍需 Mac）。",
+          "why": "做苹果应用原型不再被电脑环境和开发配置卡住，普通人也能随手试想法。",
+          "source": "@OpenAIDevs",
+          "tag": "Agent",
+          "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+          "related": [
+            "9to5Mac",
+            "Greg Brockman"
+          ],
+          "related_urls": [
+            "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+            "https://x.com/gdb/status/2137635018843603293"
+          ]
+        },
+        {
+          "title": "阶跃星辰发布长程编程桌面端 Step Code",
+          "detail": "阶跃星辰推出桌面编程工作区 Step Code Desktop，深度整合自家模型，主打可连续跑数小时的复杂开发任务，通过多个子智能体并行改代码，并支持静态网站一键发布。",
+          "why": "国产模型厂商正把竞争从网页对话框推向“长时间自主干活”的桌面工作区。",
+          "source": "@StepFun_ai",
+          "tag": "Agent",
+          "url": "https://x.com/StepFun_ai/status/2137562420566806965"
+        },
+        {
+          "title": "谷歌明年初禁止 AI 智能体接入广告管理平台",
+          "detail": "据 The Decoder 报道，谷歌将自 2027 年 1 月起禁止 AI 智能体自动操作 Google Ad Manager 等广告管理平台；谷歌随后澄清，普通广告主常用的 Google Ads 暂不实行一刀切禁令。",
+          "why": "大平台开始给自动化智能体划定禁区，防误操作和防滥用正成为新红线。",
+          "source": "The Decoder",
+          "tag": "政策",
+          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Claude 桌面端暗藏设备扫描模块引发风波",
+          "detail": "开发者逆向发现 Claude 桌面端内置名为 Umber Finch 的隐藏模块，据测试会对电脑执行 153 项系统查询并采集硬件与键鼠活动信息；Anthropic 承认曾对部分账号开启以打击黑产转售，未读聊天记录且现已关闭。",
+          "why": "即使初衷是反滥用，未经告知扫描用户本机仍重创开发者信任，引发社区“弃用潮”。",
+          "source": "The Decoder",
+          "tag": "产品",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+          "related": [
+            "Addy Osmani 回应",
+            "HN 检出工具"
+          ],
+          "related_urls": [
+            "https://x.com/addyosmani/status/2137276318526148657",
+            "https://github.com/LayoutXML/Umber-Finch-check"
+          ]
+        },
+        {
+          "title": "美约三分之一医生已用 AI 写病历，现账单争议",
+          "detail": "据《华盛顿邮报》报道，美国目前约三分之一的医生已使用 AI 病历记录助手整理问诊内容；但不少患者反映收到意外加价账单，一项研究称工具或与每位医生年均多收 3044 美元有关。",
+          "why": "AI 帮医生省下了文书时间，但也让医疗收费明细变复杂，患者得更留心账单。",
+          "source": "华盛顿邮报（据 Techmeme）",
+          "tag": "产品",
+          "url": "https://www.techmeme.com/261228/p12#a261228p12"
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "2026 开源大模型注意力架构全景统计发布",
+          "detail": "AI 学者 Sebastian Raschka 梳理 2026 年超 100 款开源大模型发现，分组查询注意力（一种省显存的经典设计）在千亿参数以下模型中仍占 88%；但超大旗舰模型正加速转向更省内存的新架构。",
+          "why": "一张图看清今年开源模型的技术主流，提速省显存已是各家必争之地。",
+          "source": "Sebastian Raschka",
+          "tag": "研究",
+          "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+          "related": [
+            "@rasbt 帖文"
+          ],
+          "related_urls": [
+            "https://x.com/rasbt/status/2137562319932498005"
+          ]
+        },
+        {
+          "title": "中科大团队用多智能体推进近 40 年几何难题",
+          "detail": "中科大研究者开源多智能体科研系统 Ramulus，通过任务树让多个智能体接力探索；论文声称该系统用两条不同证明路径，把悬而未决近 40 年的平面网格最短路比例问题收窄至极精确区间。",
+          "why": "展示了多智能体接力做长期科研探索的潜力，相关结果仍有待数学界同行核验。",
+          "source": "arXiv 2612.41435",
+          "tag": "论文",
+          "url": "https://arxiv.org/abs/2612.41435",
+          "related": [
+            "GitHub 开源",
+            "机器之心"
+          ],
+          "related_urls": [
+            "https://github.com/MoGuanlin/Ramulus",
+            "https://www.jiqizhixin.com/articles/2026-12-28-10"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：新加坡正式刑事起诉 Megaspeed 涉芯片案",
+          "detail": "新加坡周一以两项反洗钱相关罪名正式刑事起诉本地公司 Megaspeed，成为全球首个在英伟达芯片违规转运案中起诉该公司的国家；据报道涉案 576 台 H800 服务器，明年 2 月开庭。",
+          "why": "继美国调查与制裁后，东南亚本地司法也正式出手，AI 芯片灰色流转空间骤缩。",
+          "source": "BBC",
+          "tag": "政策",
+          "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+          "related": [
+            "CNBC"
+          ],
+          "related_urls": [
+            "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+          ]
+        },
+        {
+          "title": "美法官命 OpenAI 在 1 月 4 日前向苹果交文件",
+          "detail": "苹果诉 OpenAI 及前高管 Tang Tan 窃取商业机密案迎新进展，美联邦法官裁定 OpenAI 与硬件团队 io Products 须在 1 月 4 日前提交涉案关键词文件，但也要求苹果收窄检索范围。",
+          "why": "OpenAI 进军 AI 硬件的法律阻力持续升级，高管挖角正面临严苛的取证审查。",
+          "source": "9to5Mac",
+          "tag": "政策",
+          "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+          "related": [
+            "TestingCatalog"
+          ],
+          "related_urls": [
+            "https://x.com/testingcatalog/status/2137656344710631616"
+          ]
+        },
+        {
+          "title": "SemiAnalysis：四季度新发布 AI 模型达 228 个",
+          "detail": "研究机构 SemiAnalysis 统计显示，2026 年第四季度全球新发布 AI 模型达 228 个，平均每天约 3 款；发布节奏已连续两个季度近乎翻倍，创下历史新高。",
+          "why": "模型上新速度快到让人目不暇接，对应用方来说“怎么选、怎么换”比追新更重要。",
+          "source": "@SemiAnalysis_",
+          "tag": "市场",
+          "url": "https://x.com/SemiAnalysis_/status/2137337925952024709"
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "《人工智能法（草案）》提请全国人大常委会初审",
+          "detail": "12 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会会议初次审议；草案共 6 章 81 条，明确建立分级分类治理机制，并对不履行安全义务等行为规定法律责任。",
+          "why": "我国人工智能领域首部基础性综合立法迈出关键一步，产业合规将有法可依。",
+          "source": "中国人大网（新华社）",
+          "tag": "政策",
+          "url": "http://npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+          "related": [
+            "The Information（据 Techmeme）"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261228/p9#a261228p9"
+          ]
+        },
+        {
+          "title": "美国防部将长鑫存储移出“中国军工企业清单”",
+          "detail": "据路透社报道，美国国防部已正式将国内存储芯片龙头长鑫存储（CXMT）从“中国军工企业清单”中移除；此前长鑫存储于今年起诉美方，美方此次援引了 8 月的上诉法院裁决。",
+          "why": "国产存储芯片大厂通过法律途径成功移出清单，海外业务和供应链压力有所缓和。",
+          "source": "路透社（据 Techmeme）",
+          "tag": "芯片",
+          "url": "https://www.techmeme.com/261228/p17#a261228p17"
+        },
+        {
+          "title": "更新：防 AI 攻击，国内大型国有银行拟加码网安预算",
+          "detail": "继日前曝出多起针对支付机构的 AI 辅助网攻后，据路透社与彭博报道，国内大型国有银行计划将 2027 年网络安全预算提高最多 15%，部分机构已收紧夜间转账等支付风控。",
+          "why": "AI 攻防正倒逼国内金融基础设施加快升级，普通用户的夜间和大额转账验证或将更严。",
+          "source": "路透社（据 Techmeme）",
+          "tag": "市场",
+          "url": "https://www.techmeme.com/261228/p7#a261228p7",
+          "related": [
+            "彭博（据 Techmeme）"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261228/p8#a261228p8"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "实用提示词走红：让 AI 交代“设计取舍”避开敷衍味",
+          "summary": "中文 X 圈热传一条防 AI 敷衍产出的提示词技巧：要求模型在做任务时随时记录未写明的审美与设计取舍，完成后连同备选方案一并列出，方便人把控最终质量。",
+          "url": "https://x.com/dotey/status/2137437601707487394"
+        },
+        {
+          "title": "HN 热议：《深入一位 DeepSeek 工程师的思考》",
+          "summary": "一篇翻译并解读 DeepSeek 底层算子工程师刘胜与年终随笔的文章登上 HN 热门，从一线研发视角回望中美 AI 竞速与行业变化，引发海外开发者热烈讨论。",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        },
+        {
+          "title": "Gartner 炒作周期靠谱吗？学者让 AI 扒了 32 张旧图核查",
+          "summary": "沃顿商学院教授 Ethan Mollick 让 AI 梳理 32 张 Gartner 历年曲线共 1061 个技术节点并对照社区热度核验，质疑其预测准确性，在 X 上引发广泛讨论。",
+          "url": "https://x.com/emollick/status/2137568257704165653"
+        }
+      ]
+    }
+  ],
+  "brand": ""
+}
