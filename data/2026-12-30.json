@@ -1,0 +1,275 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-30",
+  "tldr_heading": "⚡ 今日要点",
+  "tldr": [
+    {
+      "title": "谷歌模型代码遭窃",
+      "text": "黑客借员工凭证侵入谷歌云测试环境，窃走两款 Gemini 4 模型代码，谷歌已联手执法机构调查。"
+    },
+    {
+      "title": "Anthropic 致歉删数据",
+      "text": "Claude 暗藏设备扫描模块引发风波后，Anthropic 公开道歉并称正在删除收集的设备信息。"
+    },
+    {
+      "title": "开源端侧与视频模型齐发",
+      "text": "Telegram 开源 34 MB 离线语音模型登顶热榜，国产视频模型 MAGI-2 与蚂蚁全双工语音模型同日开源。"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Telegram 开源 34 MB 离线语音模型 TinyASR，登顶 HF 热榜",
+          "detail": "Telegram 以 Apache 2.0 协议开源端侧语音识别模型 TinyASR，支持 75 种语言离线转写，单语种模型仅约 30 至 38 MB。官方自报平均词错率 12.3%，并称多数测试优于谷歌与苹果内置方案。",
+          "why": "手机和本地应用能免费集成离线语音转写，不联网、不花接口费也能用。",
+          "source": "Hugging Face",
+          "tag": "开源",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+          "related": [
+            "TestingCatalog",
+            "MarkTechPost"
+          ],
+          "related_urls": [
+            "https://x.com/testingcatalog/status/2138000431728955424",
+            "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+          ]
+        },
+        {
+          "title": "MOSS-TTS-2.0 登顶美国区公开接口中文语音榜",
+          "detail": "独立评测机构 Artificial Analysis 公布语音竞技场榜单，MOSS AI 的 MOSS-TTS-2.0-Pro-Preview 在美国区公开 API 模型中拿下中文第一、英文第二，每百万字符定价 2.99 美元（远低于竞品 Eleven v4）。",
+          "why": "出海做中文或双语配音、语音助手的团队，多了一个高性价比的高品质接口选项。",
+          "source": "@ArtificialAnlys",
+          "tag": "模型发布",
+          "url": "https://x.com/ArtificialAnlys/status/2137710810671755584"
+        },
+        {
+          "title": "开源超微型语音合成模型 Kanti Tiny 走红，仅 254 KB",
+          "detail": "开发者开源纯 CPU 运行的英文神经语音合成模型 Kanti Tiny，连带推理引擎总大小仅 254 KB，可直接塞进 ESP32-C3 等廉价单片机本地发声，登上 Hacker News 热榜（209 赞）。",
+          "why": "几块钱的物联网小硬件不联网也能说出自然人声，打开离线语音交互新空间。",
+          "source": "Kanti AI",
+          "tag": "开源",
+          "url": "https://kantiai.com/"
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Google Antigravity 上线远程会话分叉与网页交互插件",
+          "detail": "据 TestingCatalog 追踪，谷歌编程智能体平台 Antigravity 迎来更新：网页端可将运行中的远程会话一键复制分叉到新沙盒并行干活，MCP 插件（连接外部工具的统一接口）支持在网页内直接展示交互面板，桌面与网页插件也实现同步。",
+          "why": "遇到拿不准的改法可以分叉成两个 AI 同时试，省去反复重跑和切工具的麻烦。",
+          "source": "@testingcatalog",
+          "tag": "Agent",
+          "url": "https://x.com/testingcatalog/status/2138018170782781684"
+        },
+        {
+          "title": "微软测试：撤销“主管”后，多 AI 编程团队更准更省钱",
+          "detail": "据 The Decoder（部分付费墙）报道，微软研究人员测试大型编程项目时发现，去掉固定“主管 AI”、让智能体自主招募同伴和分工的扁平协作，表现优于层级架构；此前有主管模式漏掉队友已指出的音频代码缺口。",
+          "why": "给多智能体系统搭架构时，未必非要设一个总控大脑，扁平自治可能更可靠。",
+          "source": "The Decoder",
+          "tag": "研究",
+          "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "更新：Anthropic 就 Claude 暗藏设备扫描致歉并删除数据",
+          "detail": "因 Claude 桌面端暗藏“Umber Finch”设备指纹扫描引发强烈反弹，Anthropic 及工程师 Addy Osmani 公开致歉。官方称该反滥用测试于 12 月 15 至 27 日运行，波及不足 10% 个人账号（不含企业与 API），现已关停并正删除所收数据。",
+          "why": "普通用户可等新版客户端清除残留代码，这也让开发者对 AI 客户端隐私更警觉。",
+          "source": "The Decoder",
+          "tag": "产品",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "related": [
+            "The Verge",
+            "Axios"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "https://www.techmeme.com/261229/p13#a261229p13"
+          ]
+        },
+        {
+          "title": "索尼更新 PlayStation 隐私条款，允许用玩家数据训练 AI",
+          "detail": "据 The Verge 报道，索尼近日才向玩家发出通知，称已于今年 9 月 29 日生效的新隐私政策允许用 PlayStation 账号自动收集的个人信息训练 AI 与机器学习模型，且未提供明确的退出选项（HN 热议 683 赞）。",
+          "why": "消费硬件大厂把用户数据默认纳入 AI 训练集却缺乏退出开关，隐私争议持续升温。",
+          "source": "The Verge",
+          "tag": "产品",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "related": [
+            "Notebookcheck"
+          ],
+          "related_urls": [
+            "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "匿名者上传 AI 辅助证明，声称攻克数学“大统一理论”关键部分",
+          "detail": "一名匿名用户在 GitHub 上传声称由 AI 辅助完成的朗兰兹纲领部分证明，包含约 1800 万行代码与近 100 GB 数据。麻省理工数学家 Andrew Sutherland 正用 AI 独立核查，目前尚未发现错误，但审查仍在进行中。",
+          "why": "若最终通过同行验证，将成为 AI 辅助攻克顶级纯数学难题的历史性节点。",
+          "source": "Scientific American",
+          "tag": "研究",
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+          "related": [
+            "GitHub 仓库",
+            "The Decoder"
+          ],
+          "related_urls": [
+            "https://github.com/constantterm/gln",
+            "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+          ]
+        },
+        {
+          "title": "台大与英伟达提出多机器人协作框架，用共享预测“大脑”提效",
+          "detail": "台湾大学与英伟达团队在论文《Look Ahead Together, Act Locally》中提出共享预测大脑，汇总多台机器人视角并提前 0.4 秒预判场景，指导各机器人本地策略执行，自报多机基准成功率从 62.0% 升至 86.8%。",
+          "why": "不用重训单机控制策略就能让多台机器人配合更默契，降低多机协作部署门槛。",
+          "source": "arXiv 2612.45387",
+          "tag": "论文",
+          "url": "https://huggingface.co/papers/2612.45387",
+          "related": [
+            "HuggingPapers"
+          ],
+          "related_urls": [
+            "https://x.com/HuggingPapers/status/2137943673950069080"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "谷歌披露两款 Gemini 4 模型代码在测试环境遭黑客窃取",
+          "detail": "谷歌证实，12 月 24 至 25 日有外部攻击者利用员工凭证漏洞侵入独立云测试环境，窃走 Gemini 4 Hydrogen 与 Carbon 两款公开模型的代码副本。谷歌称未涉及用户或训练数据，正配合 FBI 调查；据路透社，这是头部 AI 公司首次公开模型代码失窃。",
+          "why": "前沿 AI 权重与代码正成高危窃密目标，模型资产安全防护进入新阶段。",
+          "source": "Google Blog",
+          "tag": "市场",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "related": [
+            "FT 报道",
+            "Reuters"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261229/p22#a261229p22",
+            "https://www.techmeme.com/261229/p15#a261229p15"
+          ]
+        },
+        {
+          "title": "五大 AI 掌门人同意明年 2 月 9 日赴美国国会作证",
+          "detail": "美国众议院能源与商业委员会宣布，OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、谷歌 Sundar Pichai、Meta 的 Mark Zuckerberg 以及 Elon Musk 已同意于 2027 年 2 月 9 日就 AI 安全议题出席听证会。",
+          "why": "新一届国会开年即直面五大巨头掌门人，明年美国 AI 监管走向将迎来风向标。",
+          "source": "美众议院能源委员会",
+          "tag": "政策",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "related": [
+            "Axios",
+            "WSJ 付费墙"
+          ],
+          "related_urls": [
+            "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+            "https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Sand.ai 正式开源旗舰视频生成模型 MAGI-2 全套代码与权重",
+          "detail": "视频模型创业公司 Sand.ai 宣布向全球开发者开源旗舰模型 MAGI-2 的基础权重与推理代码，支持全模态参考、原生音画同步与多镜头调度；官方参考配置下生成 540P 有声视频需 8 张大显存 GPU，首日已有十余家芯片与算力伙伴完成适配。",
+          "why": "头部国产视频模型开放完整权重，研究机构和创业团队不必从零烧钱训练也能做二次优化。",
+          "source": "SandAI GitHub",
+          "tag": "开源",
+          "url": "https://github.com/SandAI-org/MAGI-2",
+          "related": [
+            "量子位"
+          ],
+          "related_urls": [
+            "https://www.qbitai.com/2026/12/520025.html"
+          ]
+        },
+        {
+          "title": "蚂蚁集团开源全双工语音模型 LLaDA3.0-Live，登顶 HF 论文榜",
+          "detail": "蚂蚁集团 inclusionAI 开源实时全双工语音对话模型 LLaDA3.0-Live（总参 79 亿、激活 13 亿的混合专家架构），能边听边说、自然响应打断，并可把搜索等任务委派给后台智能体，登上 Hugging Face 每日论文榜首（63 赞）。",
+          "why": "开源社区迎来可随时插话且能联动后台工具的实时语音底座，做语音助手门槛更低。",
+          "source": "HF Daily Papers",
+          "tag": "开源",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "related": [
+            "HuggingPapers"
+          ],
+          "related_urls": [
+            "https://x.com/HuggingPapers/status/2137883855420080374"
+          ]
+        },
+        {
+          "title": "摩尔线程发布 S180 显卡，配备 96 GB 显存主打游戏与本地 AI",
+          "detail": "据 Tom's Hardware 报道，摩尔线程公布消费及工作站级显卡 MTT S180，搭载 96 GB 超大显存，官方声称性能对标英伟达 RTX 5080，兼顾游戏与本地大模型推理，但暂未公布售价、上市时间及独立实测数据。",
+          "why": "96 GB 显存直击本地跑大模型的痛点，但实际驱动生态与售价仍待后续落地验证。",
+          "source": "Tom's Hardware",
+          "tag": "芯片",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/261229/p21#a261229p21"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "#DeClaude 发酵：开发者对 Anthropic 信任度跌至低点",
+          "summary": "继设备扫描风波后，HN 涌现多篇高赞吐槽（最高 878 赞），开发者抱怨条款严苛、隐蔽采集过多，社区直言“和 Claude 聊天快要请律师在场”。",
+          "url": "https://latent.space/p/ainews-declaude/",
+          "related": [
+            "HN 热帖"
+          ],
+          "related_urls": [
+            "https://twitter.com/dennisivy11/status/2137618379943084101"
+          ]
+        },
+        {
+          "title": "LangChain 工程副总裁：约一半 Claude Code 花费没产出代码合并",
+          "summary": "LangChain 工程负责人发文称，团队内部约半数 AI 编程支出最终未形成有效 PR，引发关于如何用真实交付而非调用量衡量编程智能体回报的讨论。",
+          "url": "https://x.com/LangChain/status/2137998304147603760"
+        },
+        {
+          "title": "热议：哪怕开源，也不能轻信“氛围编程”产出的项目",
+          "summary": "一篇提醒警惕纯 AI 氛围编程（vibe coding）开源项目的文章登上 HN（243 赞），认为代码虽公开但没人真正逐行审过，安全隐患比传统开源更隐蔽。",
+          "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
+        }
+      ]
+    }
+  ],
+  "brand": ""
+}

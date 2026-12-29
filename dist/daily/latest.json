@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-29/",
+  "url": "/daily/2026-12-30/",
   "tldr": [
     {
-      "title": "Codex 手机做 App",
-      "text": "OpenAI 为 Codex Cloud 新增 iPhone/iPad 应用实时预览，手机直接对话生成并试玩，无需配 Xcode。"
+      "title": "谷歌模型代码遭窃",
+      "text": "黑客借员工凭证侵入谷歌云测试环境，窃走两款 Gemini 4 模型代码，谷歌已联手执法机构调查。"
     },
     {
-      "title": "Claude 暗藏扫描惹争议",
-      "text": "Anthropic 承认 Claude 桌面端曾暗中检测部分用户电脑以反黑产，引爆信任危机后已紧急关闭。"
+      "title": "Anthropic 致歉删数据",
+      "text": "Claude 暗藏设备扫描模块引发风波后，Anthropic 公开道歉并称正在删除收集的设备信息。"
     },
     {
-      "title": "国内人工智能法初审",
-      "text": "《中华人民共和国人工智能法（草案）》提请全国人大常委会初审，共 6 章 81 条明确分级治理。"
+      "title": "开源端侧与视频模型齐发",
+      "text": "Telegram 开源 34 MB 离线语音模型登顶热榜，国产视频模型 MAGI-2 与蚂蚁全双工语音模型同日开源。"
     }
   ]
 }
