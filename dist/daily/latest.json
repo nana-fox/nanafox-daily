@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-30/",
+  "url": "/daily/2026-12-31/",
   "tldr": [
     {
-      "title": "谷歌模型代码遭窃",
-      "text": "黑客借员工凭证侵入谷歌云测试环境，窃走两款 Gemini 4 模型代码，谷歌已联手执法机构调查。"
+      "title": "SpaceX 被曝用 Claude 训练 Grok",
+      "text": "据《纽约时报》报道，SpaceX 一年多来用 Anthropic 的模型训练 Grok，被投诉后切断了相关访问。"
     },
     {
-      "title": "Anthropic 致歉删数据",
-      "text": "Claude 暗藏设备扫描模块引发风波后，Anthropic 公开道歉并称正在删除收集的设备信息。"
+      "title": "阿里连发图像和语音模型",
+      "text": "Qwen-Image-3.5 主打连续上百次修图仍保住细节，Qwen-Audio-4 的英文语音合成登上独立榜单第一。"
     },
     {
-      "title": "开源端侧与视频模型齐发",
-      "text": "Telegram 开源 34 MB 离线语音模型登顶热榜，国产视频模型 MAGI-2 与蚂蚁全双工语音模型同日开源。"
+      "title": "AI 安全继续升温",
+      "text": "Dario Amodei 称 Anthropic 把安全列为明年首要任务，美国政府也点名了一批应尽快更换的加密算法。"
     }
   ]
 }

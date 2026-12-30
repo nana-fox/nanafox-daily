@@ -1,6 +1,13 @@
 {
   "issues": [
     {
+      "day": "2026-12-31",
+      "title": "AI 前沿日报",
+      "url": "/daily/2026-12-31/",
+      "summary": "SpaceX 被曝用 Claude 训练 Grok",
+      "count": 11
+    },
+    {
       "day": "2026-12-30",
       "title": "AI 前沿日报",
       "url": "/daily/2026-12-30/",

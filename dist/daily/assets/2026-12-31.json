@@ -1,0 +1,183 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2026-12-31",
+  "tldr_heading": "⚡ 今日要点",
+  "tldr": [
+    {
+      "title": "SpaceX 被曝用 Claude 训练 Grok",
+      "text": "据《纽约时报》报道，SpaceX 一年多来用 Anthropic 的模型训练 Grok，被投诉后切断了相关访问。"
+    },
+    {
+      "title": "阿里连发图像和语音模型",
+      "text": "Qwen-Image-3.5 主打连续上百次修图仍保住细节，Qwen-Audio-4 的英文语音合成登上独立榜单第一。"
+    },
+    {
+      "title": "AI 安全继续升温",
+      "text": "Dario Amodei 称 Anthropic 把安全列为明年首要任务，美国政府也点名了一批应尽快更换的加密算法。"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "阿里发布 Qwen-Image-3.5，主打连续修图不跑偏",
+          "detail": "阿里发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、按图修改和多轮编辑。官方称连续 100 多次修改后，没被点名改动的部分仍能保持一致，一次最多可参考 10 张图，并能直接生成透明背景图。",
+          "why": "反复改海报或商品图时，前面已经改好的细节更不容易被带跑。",
+          "source": "@Alibaba_Qwen",
+          "tag": "模型发布",
+          "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+          "related": [
+            "Arena 图像编辑榜",
+            "The Decoder"
+          ],
+          "related_urls": [
+            "https://x.com/arena/status/2138185083374764109",
+            "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "英伟达 SceneAnything：一段视频生成可编辑 3D 场景",
+          "detail": "英伟达发布 SceneAnything，用多个智能体把一段视频拆成能在 Blender（三维建模软件）里单独编辑的物体。用户可以挪动物体、重新打光，或换一个机位重新渲染。",
+          "why": "拍一段视频，就有机会得到还能继续改的三维场景，而不只是看起来像的画面。",
+          "source": "@NVIDIAAI",
+          "tag": "Agent",
+          "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
+          "related": [
+            "AlphaSignal"
+          ],
+          "related_urls": [
+            "https://alphasignal.ai/news/nvidia-s-sceneanything-turns-phone-video-into-editable-blender-scenes"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "据报道 SpaceX 曾用 Claude 的回答训练 Grok",
+          "detail": "据《纽约时报》报道，SpaceX 团队一年多来把 Grok 的回答和 Anthropic 的模型做对比，有时直接拿 Claude 的回答当训练数据。Anthropic 投诉后，SpaceX 切断了相关访问，负责训练 Grok 的团队没有再恢复。",
+          "why": "拿别家模型的输出训练自己的模型，再次成为头部公司之间的争议。",
+          "source": "The New York Times（据 The Decoder）",
+          "tag": "行业",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "related": [
+            "The Decoder",
+            "HN 讨论"
+          ],
+          "related_urls": [
+            "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+            "https://news.ycombinator.com/item?id=51121955"
+          ]
+        },
+        {
+          "title": "Dario Amodei：Anthropic 把安全列为明年首要任务",
+          "detail": "Anthropic 首席执行官 Dario Amodei 发文称，公司近几个月已把部分最强的能力研究人员调去做安全，1 月还会进一步加强。他说 Anthropic 挡住了本周的攻击，但也承认谁被攻破有运气成分，并支持把可用的研发算力与安全标准挂钩。",
+          "why": "如果模型能被直接偷走，领先本身意义不大，加强安全可能拖慢研发。",
+          "source": "@DarioAmodei",
+          "tag": "政策",
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+          "related": [
+            "TestingCatalog"
+          ],
+          "related_urls": [
+            "https://x.com/testingcatalog/status/2138420297430597954"
+          ]
+        },
+        {
+          "title": "更新：据报道 FBI 正在调查 Gemini 模型代码失窃",
+          "detail": "据报道，美国联邦调查局正在调查谷歌 Gemini 模型代码遭窃一事。谷歌此前披露，黑客从云测试环境拿走了 Gemini 4 Hydrogen 和 Carbon 的代码副本，但究竟还拿走了什么仍不清楚。",
+          "why": "如果失窃范围超出代码、涉及模型权重，风险会大得多。",
+          "source": "The Verge（援引 FT）",
+          "tag": "行业",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "title": "美国政府点名应尽快更换的加密算法",
+          "detail": "美国政府发布后量子密码的后续联合声明，点名 DSA、部分已弃用的密钥交换算法，以及 P-256、Ed25519 等椭圆曲线算法，要求加快换成能抵御未来量子计算机的新标准。声明称，此前关于前沿 AI 实验室数学发现带来风险的判断没有改变。",
+          "why": "用这些算法保护敏感信息的系统，需要更早安排更换。",
+          "source": "NIST",
+          "tag": "政策",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Qwen-Audio-4 英文语音合成登上独立榜单第一",
+          "detail": "阿里发布 Qwen-Audio-4 系列，包括实时对话、语音合成和语音识别。独立评测机构 Artificial Analysis 显示，其中的语音合成模型在两项英文语音竞技场榜单上都排第一；目前接口仅通过阿里云国内站提供。",
+          "why": "做英文配音和语音产品的团队多了一个榜单领先的选项，但海外调用还受限。",
+          "source": "量子位",
+          "tag": "模型发布",
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "related": [
+            "Artificial Analysis"
+          ],
+          "related_urls": [
+            "https://x.com/ArtificialAnlys/status/2138152552936124831"
+          ]
+        },
+        {
+          "title": "小米发布通用机器人模型 Xiaomi-Robotics-2",
+          "detail": "小米发布机器人基础模型 Xiaomi-Robotics-2。官方自报它在没见过的环境里，仅凭自然语言指令完成了 200 多个开放任务；在小米汽车工厂，两台机器人连续 20 小时折叠了 3294 个料箱。",
+          "why": "机器人能不能在真实工厂长时间稳定干活，比单次演示更能说明问题。",
+          "source": "量子位（小米供稿）",
+          "tag": "产品",
+          "url": "https://www.qbitai.com/2026/12/520099.html"
+        },
+        {
+          "title": "字节发布可交互世界模型 SeedWorld",
+          "detail": "字节跳动发布世界模型 SeedWorld，可生成带物理效果和声音的三维场景，并允许用户布置场景、控制物体运动和镜头。首个预览版目前只邀请企业合作伙伴使用。",
+          "why": "做游戏、仿真或机器人训练的团队，可以更精确地控制生成出来的虚拟世界。",
+          "source": "The Decoder",
+          "tag": "模型发布",
+          "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+        },
+        {
+          "title": "Kimi 上线生命科学套件，集成约 20 个科研技能",
+          "detail": "月之暗面推出「Kimi 生命科学」套件，安装后可启用约 20 个科研技能，并连接十余个生物医学数据库，用于靶点评估、组学分析、蛋白质设计和论文撰写。",
+          "why": "做生命科学研究的人，可以把查文献、找结构和写论文放在同一个助手里完成。",
+          "source": "机器之心",
+          "tag": "产品",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-30-11"
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "图解大模型如何工作",
+          "summary": "一篇用图解释大模型怎样预测下一个词的入门文章登上 Hacker News 热榜，约 640 分，适合想搞懂模型原理的读者。",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "related": [
+            "HN 讨论"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=51120884"
+          ]
+        }
+      ]
+    }
+  ],
+  "brand": ""
+}
