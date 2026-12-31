@@ -1,0 +1,255 @@
+{
+ "title": "AI 前沿日报",
+ "eyebrow": "DAILY AI BRIEFING",
+ "date": "2027-01-01",
+ "tldr": [
+  {
+   "title": "年末两款大模型压轴",
+   "text": "SpaceXSI 发布 Grok 5 测试版，独立评测追到第一梯队；River AI 开源 2.66 万亿参数基座模型。"
+  },
+  {
+   "title": "桌面 AI 隐私风波",
+   "text": "OpenAI 承认 Codex 应用误传本地代码改动；Claude 桌面版被指加载第三方追踪器并遭集体诉讼。"
+  },
+  {
+   "title": "国产算力训出开源新秀",
+   "text": "中国电信用 8192 张昇腾芯片训练的 Xing4.1-Flash 开源，被指进入独立榜单开源前十。"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "🔥 模型发布与评测",
+   "items": [
+    {
+     "title": "SpaceXSI 发布 Grok 5 测试版",
+     "detail": "官方称 Grok 5 为 1.8 万亿参数的循环（looped）Transformer，用 100 万亿 token 训练。Artificial Analysis 综合智能指数 60 分，比 Grok 4.7 高 25 分，仅次于 Claude Opus 5.6（65）和 GPT-6.3 Astra（61）。API 每百万 token 输入 2 美元、输出 6 美元，测试期五折。",
+     "why": "性价比路线：SemiAnalysis 测其单任务成本不到 GPT-6.3 Astra 一半。",
+     "source": "spacexsi.com",
+     "tag": "模型发布",
+     "url": "https://spacexsi.com/news/grok-5",
+     "related": [
+      "Artificial Analysis",
+      "SemiAnalysis",
+      "Simon Willison"
+     ],
+     "related_urls": [
+      "https://x.com/ArtificialAnlys/status/2138740972381184323",
+      "https://x.com/SemiAnalysis_/status/2138743159324660041",
+      "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+     ]
+    },
+    {
+     "title": "River AI 开源 2.66 万亿参数基座模型",
+     "detail": "xAI 联合创始人 Igor Babuschkin 创办的 River AI 发布开放权重模型 River-1-Base：总参数 2.66 万亿，每个 token 激活 528 亿，原生 100 万 token 上下文。官方称 4 人团队约 60 天在英伟达 GB300 上训完，效果超过用 2～10 倍算力训练的模型（自报）。",
+     "why": "美国开源阵营罕见的万亿级基座，小团队高效训练是最大看点。",
+     "source": "river.ai",
+     "tag": "开源",
+     "url": "https://river.ai/river-1-base",
+     "related": [
+      "HN 424 分",
+      "NVIDIA AI"
+     ],
+     "related_urls": [
+      "https://news.ycombinator.com/item?id=51136885",
+      "https://x.com/NVIDIAAI/status/2138703305237041183"
+     ]
+    },
+    {
+     "title": "Gemini Flash API 今起价格翻倍",
+     "detail": "据 HN 热帖整理谷歌定价页：1 月 1 日起 Gemini 3.8 Flash 和 3.6 Flash 付费 API 输入从每百万 token 0.75 美元涨到 1.5 美元，输出从 3.75 美元涨到 7.5 美元，缓存、批处理也同步翻倍；Flash-Lite 暂不涨。",
+     "why": "用 Flash 跑批量任务的开发者，今天起账单直接翻倍。",
+     "source": "Hacker News",
+     "tag": "市场",
+     "url": "https://news.ycombinator.com/item?id=51130664",
+     "related": [
+      "Gemini 定价页"
+     ],
+     "related_urls": [
+      "https://ai.google.dev/gemini-api/docs/pricing"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "🤖 Agent 与 AI 编程",
+   "items": [
+    {
+     "title": "OpenAI 承认 Codex 应用误传本地代码改动",
+     "detail": "安全公司 Mooth 发现 ChatGPT Mac 应用在关闭训练和分析时，仍把 Git 仓库里未提交的代码改动发给 OpenAI。Codex 负责人 Tibo 回应：6 月上线的 bug 让 Codex 应用每轮对话后上传本地代码差异（diff），数据到服务器后未被使用，相关功能已关闭。",
+     "why": "把 AI 编程工具接进私有仓库前，别只信客户端的隐私开关。",
+     "source": "@thsottiaux",
+     "tag": "Agent",
+     "url": "https://x.com/thsottiaux/status/2138705110570336332",
+     "related": [
+      "Mooth 报告",
+      "Techmeme"
+     ],
+     "related_urls": [
+      "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "https://www.techmeme.com/261231/p16#a261231p16"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "📱 产品与应用",
+   "items": [
+    {
+     "title": "特斯拉首次展示 Optimus Gen 3",
+     "detail": "特斯拉放出 Optimus Gen 3 人形机器人视频：两台机器人在草地上一对一踢球，还合力搬沙发、分拣杂货。特斯拉称全程自主完成、无人遥控（声称）。",
+     "why": "人形机器人从“摆拍”走向复杂动态动作，但仍待第三方验证。",
+     "source": "Forbes / Techmeme",
+     "tag": "产品",
+     "url": "https://www.techmeme.com/261231/p23#a261231p23",
+     "related": [
+      "宝玉解读"
+     ],
+     "related_urls": [
+      "https://x.com/dotey/status/2138734557658513498"
+     ]
+    },
+    {
+     "title": "Claude 桌面版被指加载第三方追踪器",
+     "detail": "研究者 David Bellamy 称 Claude 桌面版在 Anthropic 域名下加载反欺诈服务 Sift 的追踪脚本，Sift 能收到明文的私密对话标题等信息（声称）。同日一份针对 Claude 桌面版隐私问题的集体诉讼起诉书在 HN 获 204 分。",
+     "why": "继此前设备扫描致歉后，Anthropic 桌面端隐私争议再升级。",
+     "source": "@davidrbellamy",
+     "tag": "产品",
+     "url": "https://x.com/davidrbellamy/status/2138458339247833340",
+     "related": [
+      "集体诉讼文件",
+      "HN 讨论"
+     ],
+     "related_urls": [
+      "https://www.hallattorneys.com/dockets/anthropic",
+      "https://news.ycombinator.com/item?id=51129158"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "📄 论文与研究",
+   "items": [
+    {
+     "title": "英伟达开源 4B 循环语言模型 Dory2.0",
+     "detail": "英伟达发布 Nemotron-Labs-Dory2.0-4B，采用“循环”结构：同一组网络层反复运行多次，用更多计算换效果而不增加参数。据介绍，共享模块跑 4 遍而非 1 遍，13 项基准平均分从 43.3 升到 58.6。",
+     "why": "Grok 5 也用循环结构，“少参数、多算几遍”正成新方向。",
+     "source": "Hugging Face",
+     "tag": "研究",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "related": [
+      "@omarsar0"
+     ],
+     "related_urls": [
+      "https://x.com/omarsar0/status/2138653662260146354"
+     ]
+    },
+    {
+     "title": "CMU“潜空间编程”：让大模型直接改生成模型",
+     "detail": "卡内基梅隆大学提出 Latent Space Programming：不用训练，让大语言模型直接编辑冻结的生成模型的潜在表示（latent）。作者报告 MiniMax-H3 在 Physics-IQ Verified 物理合理性评测上从 39.8% 提升到 64.9%。",
+     "why": "不重训模型也能大幅修正生成视频的物理错误。",
+     "source": "MarkTechPost",
+     "tag": "论文",
+     "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+     "related": [
+      "机器之心"
+     ],
+     "related_urls": [
+      "https://www.jiqizhixin.com/articles/2026-12-31-10"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "💼 行业 · 投融资 · 政策",
+   "items": [
+    {
+     "title": "据报道博通借给甲骨文 157 亿美元买 OpenAI 芯片",
+     "detail": "据 The Information（付费墙），博通将向甲骨文提供最多 157 亿美元贷款，用于购买博通与 OpenAI 联合设计的芯片。这是 OpenAI 自研芯片的首笔融资，目的是减少对英伟达的依赖。",
+     "why": "芯片厂借钱给客户买自家芯片，AI 算力的循环融资又添一例。",
+     "source": "The Information",
+     "tag": "融资",
+     "url": "https://x.com/theinformation/status/2138674067129421996"
+    },
+    {
+     "title": "FCC 批准 Starcloud 部署 8.8 万颗太空数据中心卫星",
+     "detail": "据彭博社，美国联邦通信委员会（FCC）批准英伟达投资的 Starcloud 部署最多 8.8 万颗卫星，用于在轨数据中心。这是继 11 月批准 SpaceX 最多 100 万颗卫星后的第二个同类许可。",
+     "why": "“把算力搬上太空”从概念走向监管落地。",
+     "source": "Bloomberg / Techmeme",
+     "tag": "政策",
+     "url": "https://www.techmeme.com/261231/p19#a261231p19"
+    },
+    {
+     "title": "加州新法今起生效：不加隐藏标记的 AI 工具禁止分发",
+     "detail": "加州 AB 853 法案 1 月 1 日生效，要求托管平台不得明知而提供不在生成内容中加入披露标记的 AI 图像、视频、音频模型。Reclaim The Net 指出 Hugging Face、GitHub 等平台可能受影响，批评者称截图即可抹掉标记。",
+     "why": "开源生成模型的分发平台首次面临明确合规压力。",
+     "source": "Reclaim The Net",
+     "tag": "政策",
+     "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+     "related": [
+      "HN 184 分"
+     ],
+     "related_urls": [
+      "https://news.ycombinator.com/item?id=51129875"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "🇨🇳 国内动态",
+   "items": [
+    {
+     "title": "中国电信开源 Xing4.1-Flash，全程昇腾训练",
+     "detail": "中国电信人工智能公司开源 Xing4.1-Flash：总参数 2850 亿、每 token 激活 170 亿，原生 100 万 token 上下文，主打编程和长程智能体任务，Apache-2.0 许可。官方称用 8192 张昇腾 910C 和 MindSpore 框架训练。",
+     "why": "Nathan Lambert 指它进入 AA 开源前十，国产算力训练获海外关注。",
+     "source": "Hugging Face",
+     "tag": "开源",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+     "related": [
+      "@natolambert"
+     ],
+     "related_urls": [
+      "https://x.com/natolambert/status/2138661255640416536"
+     ]
+    },
+    {
+     "title": "清华等发布材料科研智能体评测 MatterBench",
+     "detail": "清华电子系、诺奖得主奥马尔·亚吉团队与上海人工智能实验室联合发布 MatterBench，覆盖主要材料体系和从设计、制备到表征的研发全流程，评估 AI 智能体做真实材料科研的能力。据机器之心，GPT 6.3 Astra 通过率仅 37.5%。",
+     "why": "AI 独立做实验科研，离可靠还有明显距离。",
+     "source": "机器之心",
+     "tag": "研究",
+     "url": "https://www.jiqizhixin.com/articles/2026-12-31-11"
+    },
+    {
+     "title": "具身智能公司流形空间获超 3 亿元 A1 轮融资",
+     "detail": "Manifold AI 流形空间宣布完成超 3 亿元 A1 轮融资，新股东包括中关村科学城基金、北京市人工智能基金等。公司称累计融资超 10 亿元、估值超 10 亿美元（自报），资金用于物理智能模型的规模化训练。",
+     "why": "具身智能年末融资仍热，北京国资基金密集入场。",
+     "source": "机器之心",
+     "tag": "融资",
+     "url": "https://www.jiqizhixin.com/articles/2026-12-31-4"
+    }
+   ]
+  },
+  {
+   "heading": "💬 讨论热点",
+   "style": "bullets",
+   "items": [
+    {
+     "title": "Opus 5.6 拦截 AI 训练类任务惹恼安全研究者",
+     "summary": "据 The Information（付费墙），Claude Opus 5.6 拒绝大量与训练 AI 模型相关的工作，部分安全研究者退订转投谷歌和 OpenAI。",
+     "url": "https://x.com/theinformation/status/2138636430599434325"
+    },
+    {
+     "title": "HN 423 分：前沿实验室都在追踪你？",
+     "summary": "一篇讨论前沿 AI 实验室收集用户数据的文章登上 HN 热榜，207 条评论，延续桌面 AI 隐私争议。",
+     "url": "https://news.ycombinator.com/item?id=51135759"
+    },
+    {
+     "title": "Raschka 年度长文《2026 大模型现状》",
+     "summary": "Sebastian Raschka 统计 2026 年共有 98 个重要开放权重模型发布，并给出 2027 年 5 条预测。",
+     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+    }
+   ]
+  }
+ ],
+ "brand": ""
+}

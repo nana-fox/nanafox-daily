@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "title": "AI 前沿日报",
-  "url": "/daily/2026-12-31/",
+  "url": "/daily/2027-01-01/",
   "tldr": [
     {
-      "title": "SpaceX 被曝用 Claude 训练 Grok",
-      "text": "据《纽约时报》报道，SpaceX 一年多来用 Anthropic 的模型训练 Grok，被投诉后切断了相关访问。"
+      "title": "年末两款大模型压轴",
+      "text": "SpaceXSI 发布 Grok 5 测试版，独立评测追到第一梯队；River AI 开源 2.66 万亿参数基座模型。"
     },
     {
-      "title": "阿里连发图像和语音模型",
-      "text": "Qwen-Image-3.5 主打连续上百次修图仍保住细节，Qwen-Audio-4 的英文语音合成登上独立榜单第一。"
+      "title": "桌面 AI 隐私风波",
+      "text": "OpenAI 承认 Codex 应用误传本地代码改动；Claude 桌面版被指加载第三方追踪器并遭集体诉讼。"
     },
     {
-      "title": "AI 安全继续升温",
-      "text": "Dario Amodei 称 Anthropic 把安全列为明年首要任务，美国政府也点名了一批应尽快更换的加密算法。"
+      "title": "国产算力训出开源新秀",
+      "text": "中国电信用 8192 张昇腾芯片训练的 Xing4.1-Flash 开源，被指进入独立榜单开源前十。"
     }
   ]
 }
