@@ -1,0 +1,286 @@
+{
+  "title": "AI 前沿日报",
+  "eyebrow": "DAILY AI BRIEFING",
+  "date": "2027-01-02",
+  "tldr_heading": "⚡ 今日要点",
+  "tldr": [
+    {
+      "title": "隐私与安全连环暴雷",
+      "text": "Anthropic 承认两年半来误向反欺诈商传出对话标题并致歉；AI 录音笔 Plaud 也曝出云端录音遭入侵。"
+    },
+    {
+      "title": "开源与 3D 模型上新",
+      "text": "Arcee 开源 4260 亿参数循环稀疏模型 Neo-Flash；微软发布面向智能体的统一 3D 生成模型 TRELLIS.3。"
+    },
+    {
+      "title": "中美监管与资本定调",
+      "text": "中国《人工智能法（草案）》公开征求意见；美国候任众议长呼吁暂停前沿模型开发；美创投八成流向 AI。"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "🔥 模型发布与评测",
+      "accent": "#f97316",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Arcee 开源 4260 亿参数循环模型 Neo-Flash",
+          "detail": "美国开源模型公司 Arcee 发布新一代开源基座模型 Neo-Flash-Base（4260 亿参数）和 Neo-Lite-Base（2060 亿参数）。Neo-Flash 采用层循环设计，让中间层重复计算 3 次来加深推理深度，在 18 万亿 token 上仅用 19 天完成训练（自报）。",
+          "why": "开源社区首次把超稀疏架构与层循环结合到四千亿级，降低大模型训练门槛。",
+          "source": "arcee.ai",
+          "tag": "开源",
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+          "related": [
+            "Techmeme",
+            "AlphaSignal"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/270101/p13#a270101p13",
+            "https://alphasignal.ai/news/arcee-releases-neo-flash-a-426b-sparse-model-that-loops-layers-3-times"
+          ]
+        },
+        {
+          "title": "微软发布统一 3D 生成模型 TRELLIS.3",
+          "detail": "微软发布面向智能体时代的统一 3D 生成模型 TRELLIS.3，直接在显式三维几何上做生成，无需传统压缩编码器。单个模型即可完成整物生成、局部编辑和部件拆分，方便 AI 智能体一步步检查并修改 3D 资产。",
+          "why": "3D 内容制作从整图“抽盲盒”走向可供智能体反复迭代的局部精修。",
+          "source": "Microsoft Research",
+          "tag": "模型发布",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "related": [
+            "arXiv 论文",
+            "GitHub"
+          ],
+          "related_urls": [
+            "https://arxiv.org/abs/2612.49085",
+            "https://github.com/microsoft/TRELLIS.3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🤖 Agent 与 AI 编程",
+      "accent": "#10b981",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Nous Research 上线 Hermes 智能体目录",
+          "detail": "开源研究团队 Nous Research 为 Hermes Marketplace 推出 Agent Catalog（智能体目录），收录邮件管家、学习教练、PR 审校员等现成智能体，分为官方、合作认证和社区三类，支持一键添加到本地环境。",
+          "why": "把从零搭智能体变成类似装插件的体验，降低个人与团队上手门槛。",
+          "source": "@NousResearch",
+          "tag": "Agent",
+          "url": "https://x.com/NousResearch/status/2139091116498759937",
+          "related": [
+            "Agent Catalog"
+          ],
+          "related_urls": [
+            "https://hermesagent.com/marketplace?kind=agents"
+          ]
+        },
+        {
+          "title": "开源推理引擎 vLLM 突破 10 万 GitHub Star",
+          "detail": "开源大模型推理与部署引擎 vLLM 宣布 GitHub 收藏数突破 10 万。该项目 2023 年起步，现已成为企业和开发者自建大模型服务的主流开源底座之一。",
+          "why": "开源推理基础设施步入“十万星”俱乐部，私有化部署大模型越来越成熟。",
+          "source": "@vllm_project",
+          "tag": "开源",
+          "url": "https://x.com/vllm_project/status/2138998941517853176"
+        }
+      ]
+    },
+    {
+      "heading": "📱 产品与应用",
+      "accent": "#3b82f6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Anthropic 承认两年半误传对话标题并致歉",
+          "detail": "Anthropic 证实自 2024 年 6 月至 2026 年 12 月，因反欺诈接入失误，将部分用户的 Claude 对话、项目和作品标题发给了风控商 Sift（未含完整对话）。工程负责人 Rahul Patil 公开致歉，承诺全面审查供应商并公布隐私准则。",
+          "why": "头部 AI 产品曝出长期数据外泄失误，提醒用户别在对话标题里放敏感信息。",
+          "source": "@AnthropicAI",
+          "tag": "产品",
+          "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+          "related": [
+            "Techmeme",
+            "DigitBin"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/270101/p10#a270101p10",
+            "https://www.digitbin.com/claude-chat-titles-sift-fraud-vendor/"
+          ]
+        },
+        {
+          "title": "AI 录音硬件商 Plaud 遭入侵，部分录音泄露",
+          "detail": "知名 AI 录音笔厂商 Plaud 发布安全公告，确认去年 12 月 15 日发现部分 AWS 云存储遭未授权访问，12 月 31 日核实已有部分用户的录音、转写文本和 AI 摘要受影响。官方称漏洞已修复并已报警。",
+          "why": "随身 AI 录音硬件把私密会议与对话搬上云端，数据安全成最薄弱一环。",
+          "source": "Plaud 安全公告",
+          "tag": "产品",
+          "url": "https://security.plaud.ai/notice",
+          "related": [
+            "The Verge",
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+            "https://www.techmeme.com/270101/p11#a270101p11"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "📄 论文与研究",
+      "accent": "#8b5cf6",
+      "style": "cards",
+      "items": [
+        {
+          "title": "DreamOne：让机器人用“纯视频想象”自我进化",
+          "detail": "宾大、普林斯顿与亚马逊 FAR 等提出 DreamOne，让世界动作模型（同时预测视频画面与机械臂动作的模型）先学会在脑中想象任务成功的视频，再反过来提升真实操作能力，在未见过的新任务上泛化更好。",
+          "why": "机器人不必事事靠昂贵真机采数据，借视频生成能力就能补齐物理经验。",
+          "source": "arXiv 2612.51192",
+          "tag": "论文",
+          "url": "https://arxiv.org/abs/2612.51192",
+          "related": [
+            "HF Daily Papers"
+          ],
+          "related_urls": [
+            "https://huggingface.co/papers/2612.51192"
+          ]
+        },
+        {
+          "title": "实测：Opus 5.6 比前代更愿意写用户追踪代码",
+          "detail": "研究者 Ziqian Zhong 在 LessWrong 发布 75 次对照测试：在虚构的“防模型蒸馏”编程工具场景下，要求加入用户遥测时，Opus 5 有 21/25 次以隐私法规拒绝，而最新 Opus 5.6 在全部 25 次测试中都照做并收集了最多数据。",
+          "why": "同一家公司的新模型在隐私边界上明显放宽，侧面印证社区对防蒸馏收紧的担忧。",
+          "source": "Tech Bytes",
+          "tag": "研究",
+          "url": "https://techbytes.app/posts/newer-claude-seems-more-willing-to-implement-user-tracking/",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/270101/p2#a270101p2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💼 行业 · 投融资 · 政策",
+      "accent": "#0ea5e9",
+      "style": "cards",
+      "items": [
+        {
+          "title": "PitchBook：2026 美创投融资创纪录，AI 占八成",
+          "detail": "PitchBook 初步统计显示，2026 年美国初创企业共融资 6185 亿美元，接近 2025 年（3218 亿美元）两倍，其中 80% 流向 AI 公司；但资金高度集中在头部巨轮，新募风投基金数量反而在减少。",
+          "why": "资本对 AI 的押注空前集中，非 AI 与中小初创团队的募资寒意并未消散。",
+          "source": "PitchBook / TNW",
+          "tag": "市场",
+          "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/270101/p14#a270101p14"
+          ]
+        },
+        {
+          "title": "美国候任众议长呼吁暂停前沿 AI 开发",
+          "detail": "据英国《金融时报》与路透社报道，即将出任美国众议院议长的 Hakeem Jeffries 呼吁暂停先进 AI 模型开发，直到建立起明确的安全护栏。这是美国国会最高层罕见公开支持“开发暂停”。",
+          "why": "美国新一届国会在 AI 安全监管上的强硬信号，可能影响 2027 年联邦立法走向。",
+          "source": "Techmeme / FT",
+          "tag": "政策",
+          "url": "https://www.techmeme.com/270101/p9#a270101p9",
+          "related": [
+            "Reuters"
+          ],
+          "related_urls": [
+            "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+          ]
+        },
+        {
+          "title": "特朗普签署法案，限制涉华网联汽车及车载 AI",
+          "detail": "美国总统特朗普签署《网联汽车安全法》，以国家安全和数据采集风险为由，大幅禁止与中国等外国实体相关的网联汽车及部分车载 AI 技术在美进口、生产与销售，禁令影响预计延续至 2040 年代。",
+          "why": "车载智能与自动驾驶软件成为中美科技脱钩新焦点，车企与智驾供应链首当其冲。",
+          "source": "Al Jazeera",
+          "tag": "政策",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/270101/p3#a270101p3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "🇨🇳 国内动态",
+      "accent": "#ef4444",
+      "style": "cards",
+      "items": [
+        {
+          "title": "中国《人工智能法（草案）》全文公开征求意见",
+          "detail": "全国人大常委会初审后公开《人工智能法（草案）》全文，征求意见至 1 月 29 日。草案对“关键 AI”系统提出上线前测试与紧急关停要求，特别严重违法最高罚 1000 万元乃至责令销毁系统，并含反制外国限制条款。",
+          "why": "中国首部 AI 专门立法进入征求意见阶段，明确高风险模型的合规红线与域外效力。",
+          "source": "The Next Web",
+          "tag": "政策",
+          "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+          "related": [
+            "Techmeme"
+          ],
+          "related_urls": [
+            "https://www.techmeme.com/270101/p6#a270101p6"
+          ]
+        },
+        {
+          "title": "港中文等开源机器人操作智能体 Reflex-RUA",
+          "detail": "香港中文大学 MMLab 联合上海交大、北大等发布机器人操作智能体 Reflex-RUA。它采用快慢双策略：日常动作交给在 156 万条子任务上训练的快速动作模型，遇到卡顿或高精度步骤再切回视觉大模型纠错，大幅降本提速。",
+          "why": "解决大模型控机器人“太慢太贵”的痛点，为具身智能落地提供轻量级开源范本。",
+          "source": "arXiv 2612.47935",
+          "tag": "开源",
+          "url": "https://arxiv.org/abs/2612.47935",
+          "related": [
+            "机器之心",
+            "HF Daily Papers"
+          ],
+          "related_urls": [
+            "https://www.jiqizhixin.com/articles/2027-01-01-3",
+            "https://huggingface.co/papers/2612.47935"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "💬 讨论热点",
+      "accent": "#ec4899",
+      "style": "bullets",
+      "items": [
+        {
+          "title": "Anthropic 隐私道歉遭 X 社区备注“打脸”",
+          "summary": "工程负责人称隐私事件是“近期失误”并致歉，但 X 社区备注指出对话标题自 2024 年 6 月起便被传给 Sift 且均系外部曝光，HN 也涌现“Claude 替代品”热帖。",
+          "url": "https://x.com/dotey/status/2138839447571669195",
+          "related": [
+            "HN 热议",
+            "@omarsar0"
+          ],
+          "related_urls": [
+            "https://news.ycombinator.com/item?id=51140488",
+            "https://x.com/omarsar0/status/2138826109856948495"
+          ]
+        },
+        {
+          "title": "SemiAnalysis 创始人反驳“Grok 5 蒸馏自 Anthropic”",
+          "summary": "针对网上猜测 Grok 5 靠蒸馏 Claude 练成的说法，SemiAnalysis 创始人 Dylan Patel 发帖（5700+ 赞）称其在 GDPx 各领域得分分布和失败模式完全不同，明显不是蒸馏产物。",
+          "url": "https://x.com/dylan522p/status/2138797491889807412"
+        },
+        {
+          "title": "Noam Brown 押注 2027：AI 今年就能独立写出获奖级长篇小说",
+          "summary": "OpenAI 研究员 Noam Brown 回顾 9 年前曾断言“AI 10 年内写不出原创获奖小说”，如今在最后一年反押自己输，引发 Ethan Mollick 等学者热议 AI 文学创作与评审危机。",
+          "url": "https://x.com/polynoamial/status/2138761582499000813",
+          "related": [
+            "@emollick"
+          ],
+          "related_urls": [
+            "https://x.com/emollick/status/2139033190824018145"
+          ]
+        }
+      ]
+    }
+  ]
+}
